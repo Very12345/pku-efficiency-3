@@ -1,0 +1,50 @@
+[
+  {
+    "file": "apparatus-journal.svg",
+    "nodes": 6,
+    "edges": 5,
+    "nodeIdsVerified": true,
+    "edgeEndpointsVerified": true,
+    "outsideNode": [],
+    "edgeLabelOverlap": [],
+    "outsideCanvas": [],
+    "width": 690,
+    "height": 675
+  },
+  {
+    "file": "apparatus-screen.svg",
+    "nodes": 6,
+    "edges": 5,
+    "nodeIdsVerified": true,
+    "edgeEndpointsVerified": true,
+    "outsideNode": [],
+    "edgeLabelOverlap": [],
+    "outsideCanvas": [],
+    "width": 1278,
+    "height": 410
+  },
+  {
+    "file": "route-journal.svg",
+    "nodes": 10,
+    "edges": 9,
+    "nodeIdsVerified": true,
+    "edgeEndpointsVerified": true,
+    "outsideNode": [],
+    "edgeLabelOverlap": [],
+    "outsideCanvas": [],
+    "width": 723,
+    "height": 1128
+  },
+  {
+    "file": "route-screen.svg",
+    "nodes": 10,
+    "edges": 9,
+    "nodeIdsVerified": true,
+    "edgeEndpointsVerified": true,
+    "outsideNode": [],
+    "edgeLabelOverlap": [],
+    "outsideCanvas": [],
+    "width": 1227,
+    "height": 1403
+  }
+]

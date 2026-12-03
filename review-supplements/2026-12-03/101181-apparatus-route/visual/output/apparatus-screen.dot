@@ -1,0 +1,16 @@
+digraph research {
+graph [bgcolor="#F4E8CA",fontname="Microsoft YaHei",fontcolor="#123662",fontsize="20",label="示例：冷冻干燥机实验装置",labelloc="t",labeljust="c",pad="0.47",margin="0.11",rankdir="LR",ranksep="0.67",nodesep="0.47",splines="polyline",outputorder="edgesfirst"];
+node [fontname="Microsoft YaHei",fontsize="16",fontcolor="#123662",color="#285584",penwidth="1.15",shape="box",style="rounded,filled",fillcolor="#DAE5F2",margin="0.35,0.14",width="1.72"];
+edge [fontname="Microsoft YaHei",fontsize="14",fontcolor="#123662",color="#183D6B",penwidth="1.45",arrowhead="normal",arrowsize="0.71"];
+"C1" [id="entity-C1",label="样品溶液",tooltip="case.json[text]",shape="note",style="filled",fillcolor="#EFCFCA",color="#9F252A",group=""];
+"C2" [id="entity-C2",label="冻干机主机",tooltip="case.json[text]",shape="box",style="rounded,filled",fillcolor="#DAE5F2",color="#285584",group=""];
+"C3" [id="entity-C3",label="冷阱",tooltip="case.json[text]",shape="box",style="rounded,filled",fillcolor="#DAE5F2",color="#285584",group=""];
+"C4" [id="entity-C4",label="真空泵",tooltip="case.json[text]",shape="box",style="rounded,filled",fillcolor="#DAE5F2",color="#285584",group=""];
+"C5" [id="entity-C5",label="冻干粉",tooltip="case.json[text]",shape="note",style="filled",fillcolor="#EFCFCA",color="#9F252A",group=""];
+"C6" [id="entity-C6",label="冷凝水",tooltip="case.json[text]",shape="note",style="filled",fillcolor="#EFCFCA",color="#9F252A",group=""];
+"C1" -> "C2" [id="relation-S1",label="进样",tooltip="S1 flow case.json[text]",color="#183D6B",fontcolor="#123662",arrowhead="normal",style="solid",penwidth="1.45",weight="1"];
+"C2" -> "C3" [id="relation-S2",label="管路",tooltip="S2 connect case.json[text]",color="#9F252A",fontcolor="#9F252A",arrowhead="none",style="dashed",penwidth="1.45",weight="1"];
+"C3" -> "C4" [id="relation-S3",label="管路",tooltip="S3 connect case.json[text]",color="#9F252A",fontcolor="#9F252A",arrowhead="none",style="dashed",penwidth="1.45",weight="1"];
+"C2" -> "C5" [id="relation-S4",label="干燥产物",tooltip="S4 flow case.json[text]",color="#183D6B",fontcolor="#123662",arrowhead="normal",style="solid",penwidth="1.45",weight="1"];
+"C3" -> "C6" [id="relation-S5",label="凝华",tooltip="S5 flow case.json[text]",color="#183D6B",fontcolor="#123662",arrowhead="normal",style="solid",penwidth="1.45",weight="1"];
+}

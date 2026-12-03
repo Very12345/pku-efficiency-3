@@ -1,0 +1,144 @@
+[
+  {
+    "case": "schematic",
+    "style": "journal",
+    "inputSha256": "ec36d20a601cd20e702801be8d6c676d1c212f7d5a8837b8762dcaee4091c8c6",
+    "nodes": [
+      {
+        "id": "E1",
+        "source": "sources/figure03-note.md §3.1 L1"
+      },
+      {
+        "id": "E2",
+        "source": "sources/figure03-note.md §3.1 L1"
+      },
+      {
+        "id": "E3",
+        "source": "sources/figure03-note.md §3.1 L2"
+      },
+      {
+        "id": "E4",
+        "source": "sources/figure03-note.md §3.1 L2"
+      },
+      {
+        "id": "E5",
+        "source": "sources/figure03-note.md §3.1 L3"
+      },
+      {
+        "id": "E6",
+        "source": "sources/figure03-note.md §3.1 L4"
+      }
+    ],
+    "edges": [
+      {
+        "id": "R1",
+        "from": "E1",
+        "to": "E2",
+        "kind": "binds",
+        "source": "sources/figure03-note.md §3.1 L1"
+      },
+      {
+        "id": "R2",
+        "from": "E2",
+        "to": "E3",
+        "kind": "recruits",
+        "source": "sources/figure03-note.md §3.1 L2"
+      },
+      {
+        "id": "R3",
+        "from": "E3",
+        "to": "E4",
+        "kind": "recruits",
+        "source": "sources/figure03-note.md §3.1 L2"
+      },
+      {
+        "id": "R4",
+        "from": "E4",
+        "to": "E5",
+        "kind": "activates",
+        "source": "sources/figure03-note.md §3.1 L3"
+      },
+      {
+        "id": "R5",
+        "from": "E5",
+        "to": "E6",
+        "kind": "upregulates-gene",
+        "source": "sources/figure03-note.md §3.1 L4"
+      }
+    ],
+    "renderer": "Graphviz through @viz-js/viz 3.31.0",
+    "svgSha256": "f00103fcfdf90061fcfc67235681a69a0df73b85f9277f2b0465f6d000f84c65",
+    "output": "schematic-journal.svg"
+  },
+  {
+    "case": "schematic",
+    "style": "screen",
+    "inputSha256": "ec36d20a601cd20e702801be8d6c676d1c212f7d5a8837b8762dcaee4091c8c6",
+    "nodes": [
+      {
+        "id": "E1",
+        "source": "sources/figure03-note.md §3.1 L1"
+      },
+      {
+        "id": "E2",
+        "source": "sources/figure03-note.md §3.1 L1"
+      },
+      {
+        "id": "E3",
+        "source": "sources/figure03-note.md §3.1 L2"
+      },
+      {
+        "id": "E4",
+        "source": "sources/figure03-note.md §3.1 L2"
+      },
+      {
+        "id": "E5",
+        "source": "sources/figure03-note.md §3.1 L3"
+      },
+      {
+        "id": "E6",
+        "source": "sources/figure03-note.md §3.1 L4"
+      }
+    ],
+    "edges": [
+      {
+        "id": "R1",
+        "from": "E1",
+        "to": "E2",
+        "kind": "binds",
+        "source": "sources/figure03-note.md §3.1 L1"
+      },
+      {
+        "id": "R2",
+        "from": "E2",
+        "to": "E3",
+        "kind": "recruits",
+        "source": "sources/figure03-note.md §3.1 L2"
+      },
+      {
+        "id": "R3",
+        "from": "E3",
+        "to": "E4",
+        "kind": "recruits",
+        "source": "sources/figure03-note.md §3.1 L2"
+      },
+      {
+        "id": "R4",
+        "from": "E4",
+        "to": "E5",
+        "kind": "activates",
+        "source": "sources/figure03-note.md §3.1 L3"
+      },
+      {
+        "id": "R5",
+        "from": "E5",
+        "to": "E6",
+        "kind": "upregulates-gene",
+        "source": "sources/figure03-note.md §3.1 L4"
+      }
+    ],
+    "renderer": "Graphviz through @viz-js/viz 3.31.0",
+    "svgSha256": "404bf904906400d32375548bf07b04e544b54ef814aee659525d20da7bdf923f",
+    "output": "schematic-screen.svg"
+  }
+]

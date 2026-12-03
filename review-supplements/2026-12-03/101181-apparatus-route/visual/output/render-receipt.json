@@ -1,0 +1,374 @@
+[
+  {
+    "case": "apparatus",
+    "style": "journal",
+    "inputSha256": "06472db4917e2bf69b18933c9202466401fe725d259f946011bc79f6645afdad",
+    "nodes": [
+      {
+        "id": "C1",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "C2",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "C3",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "C4",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "C5",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "C6",
+        "source": "case.json[text]"
+      }
+    ],
+    "edges": [
+      {
+        "id": "S1",
+        "from": "C1",
+        "to": "C2",
+        "kind": "flow",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "S2",
+        "from": "C2",
+        "to": "C3",
+        "kind": "connect",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "S3",
+        "from": "C3",
+        "to": "C4",
+        "kind": "connect",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "S4",
+        "from": "C2",
+        "to": "C5",
+        "kind": "flow",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "S5",
+        "from": "C3",
+        "to": "C6",
+        "kind": "flow",
+        "source": "case.json[text]"
+      }
+    ],
+    "renderer": "Graphviz through @viz-js/viz 3.31.0",
+    "svgSha256": "3fc4cc89ba7f9ffe46c7cd8d8ab554e4a56a0a02ae7de0f45ea8b6bc375601e9",
+    "output": "apparatus-journal.svg"
+  },
+  {
+    "case": "apparatus",
+    "style": "screen",
+    "inputSha256": "06472db4917e2bf69b18933c9202466401fe725d259f946011bc79f6645afdad",
+    "nodes": [
+      {
+        "id": "C1",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "C2",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "C3",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "C4",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "C5",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "C6",
+        "source": "case.json[text]"
+      }
+    ],
+    "edges": [
+      {
+        "id": "S1",
+        "from": "C1",
+        "to": "C2",
+        "kind": "flow",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "S2",
+        "from": "C2",
+        "to": "C3",
+        "kind": "connect",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "S3",
+        "from": "C3",
+        "to": "C4",
+        "kind": "connect",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "S4",
+        "from": "C2",
+        "to": "C5",
+        "kind": "flow",
+        "source": "case.json[text]"
+      },
+      {
+        "id": "S5",
+        "from": "C3",
+        "to": "C6",
+        "kind": "flow",
+        "source": "case.json[text]"
+      }
+    ],
+    "renderer": "Graphviz through @viz-js/viz 3.31.0",
+    "svgSha256": "52511014acbf42e86d943f1ab462d0261147661fe512ca5614920ce712da8883",
+    "output": "apparatus-screen.svg"
+  },
+  {
+    "case": "route",
+    "style": "journal",
+    "inputSha256": "c6c8e155bb6cd7f11ede1cd028e1e8a488f96649a6bf708b44a1ee32b630c16a",
+    "nodes": [
+      {
+        "id": "E1",
+        "source": "task.md §2.1"
+      },
+      {
+        "id": "E2",
+        "source": "task.md §2.2"
+      },
+      {
+        "id": "E3",
+        "source": "task.md §2.1"
+      },
+      {
+        "id": "E4",
+        "source": "task.md §3.1"
+      },
+      {
+        "id": "E5",
+        "source": "task.md §3.1"
+      },
+      {
+        "id": "E6",
+        "source": "task.md §3.2"
+      },
+      {
+        "id": "E7",
+        "source": "task.md §4.1"
+      },
+      {
+        "id": "E8",
+        "source": "task.md §4.2"
+      },
+      {
+        "id": "E9",
+        "source": "task.md §4.3"
+      },
+      {
+        "id": "E10",
+        "source": "task.md §5"
+      }
+    ],
+    "edges": [
+      {
+        "id": "R1",
+        "from": "E3",
+        "to": "E2",
+        "kind": "flow",
+        "source": "task.md §2.1-2.2"
+      },
+      {
+        "id": "R2",
+        "from": "E1",
+        "to": "E2",
+        "kind": "flow",
+        "source": "task.md §2.1-2.2"
+      },
+      {
+        "id": "R3",
+        "from": "E2",
+        "to": "E4",
+        "kind": "flow",
+        "source": "task.md §3.1"
+      },
+      {
+        "id": "R4",
+        "from": "E5",
+        "to": "E4",
+        "kind": "flow",
+        "source": "task.md §3.1"
+      },
+      {
+        "id": "R5",
+        "from": "E4",
+        "to": "E6",
+        "kind": "flow",
+        "source": "task.md §3.2"
+      },
+      {
+        "id": "R6",
+        "from": "E6",
+        "to": "E7",
+        "kind": "flow",
+        "source": "task.md §4.1"
+      },
+      {
+        "id": "R7",
+        "from": "E7",
+        "to": "E8",
+        "kind": "flow",
+        "source": "task.md §4.2"
+      },
+      {
+        "id": "R8",
+        "from": "E8",
+        "to": "E9",
+        "kind": "flow",
+        "source": "task.md §4.3"
+      },
+      {
+        "id": "R9",
+        "from": "E9",
+        "to": "E10",
+        "kind": "flow",
+        "source": "task.md §5"
+      }
+    ],
+    "renderer": "Graphviz through @viz-js/viz 3.31.0",
+    "svgSha256": "117b9a5d7b57b8fbfb4c21dcc4b4118e473757d8376837c1c392a7ca338c1873",
+    "output": "route-journal.svg"
+  },
+  {
+    "case": "route",
+    "style": "screen",
+    "inputSha256": "c6c8e155bb6cd7f11ede1cd028e1e8a488f96649a6bf708b44a1ee32b630c16a",
+    "nodes": [
+      {
+        "id": "E1",
+        "source": "task.md §2.1"
+      },
+      {
+        "id": "E2",
+        "source": "task.md §2.2"
+      },
+      {
+        "id": "E3",
+        "source": "task.md §2.1"
+      },
+      {
+        "id": "E4",
+        "source": "task.md §3.1"
+      },
+      {
+        "id": "E5",
+        "source": "task.md §3.1"
+      },
+      {
+        "id": "E6",
+        "source": "task.md §3.2"
+      },
+      {
+        "id": "E7",
+        "source": "task.md §4.1"
+      },
+      {
+        "id": "E8",
+        "source": "task.md §4.2"
+      },
+      {
+        "id": "E9",
+        "source": "task.md §4.3"
+      },
+      {
+        "id": "E10",
+        "source": "task.md §5"
+      }
+    ],
+    "edges": [
+      {
+        "id": "R1",
+        "from": "E3",
+        "to": "E2",
+        "kind": "flow",
+        "source": "task.md §2.1-2.2"
+      },
+      {
+        "id": "R2",
+        "from": "E1",
+        "to": "E2",
+        "kind": "flow",
+        "source": "task.md §2.1-2.2"
+      },
+      {
+        "id": "R3",
+        "from": "E2",
+        "to": "E4",
+        "kind": "flow",
+        "source": "task.md §3.1"
+      },
+      {
+        "id": "R4",
+        "from": "E5",
+        "to": "E4",
+        "kind": "flow",
+        "source": "task.md §3.1"
+      },
+      {
+        "id": "R5",
+        "from": "E4",
+        "to": "E6",
+        "kind": "flow",
+        "source": "task.md §3.2"
+      },
+      {
+        "id": "R6",
+        "from": "E6",
+        "to": "E7",
+        "kind": "flow",
+        "source": "task.md §4.1"
+      },
+      {
+        "id": "R7",
+        "from": "E7",
+        "to": "E8",
+        "kind": "flow",
+        "source": "task.md §4.2"
+      },
+      {
+        "id": "R8",
+        "from": "E8",
+        "to": "E9",
+        "kind": "flow",
+        "source": "task.md §4.3"
+      },
+      {
+        "id": "R9",
+        "from": "E9",
+        "to": "E10",
+        "kind": "flow",
+        "source": "task.md §5"
+      }
+    ],
+    "renderer": "Graphviz through @viz-js/viz 3.31.0",
+    "svgSha256": "0ad8bcf0f8eeb41c5db3b8bd9cf4c67590a32f6e1c059d0d721665d8fc72034c",
+    "output": "route-screen.svg"
+  }
+]

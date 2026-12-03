@@ -1,0 +1,81 @@
+{
+  "input_sha256": "0ee55316384d023b9c9d278e4e3cbdd7b3710e1cc153fc75da2d590db36a8880",
+  "evidence_map_sha256": "efdd02c699505db1b5c51f67a759655067984a78f4eee918b43978fba7caf776",
+  "archived_original_picture_frames": {
+    "5": [
+      {
+        "shape": "figure-05-Fig.-1-重建",
+        "width_in": 4.909,
+        "height_in": 0.0,
+        "crop": [
+          0.0625,
+          0.0,
+          0.0625,
+          0.0
+        ]
+      }
+    ]
+  },
+  "versions": [
+    {
+      "file": "academic-deck-journal.pptx",
+      "styles": "journal",
+      "slides": 8,
+      "sha256": "cecc7cb02fb066ce062f74987b4a555b25d8f1c65dde170c82835fa288a3f8c9",
+      "text_tables_image_blobs_notes_equal_to_candidate": true,
+      "pages_with_visible_source_footer": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "picture_frames": {
+        "5": [
+          {
+            "shape": "figure-05-Fig.-1-重建",
+            "width_in": 7.086,
+            "height_in": 4.65,
+            "crop": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "file": "academic-deck-screen.pptx",
+      "styles": "screen",
+      "slides": 8,
+      "sha256": "834297cf744ab4c59a267f3f3d5f6b746992e53f2123e8fe8b113a75998e37e9",
+      "text_tables_image_blobs_notes_equal_to_candidate": true,
+      "pages_with_visible_source_footer": [
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "picture_frames": {
+        "5": [
+          {
+            "shape": "figure-05-Fig.-1-重建",
+            "width_in": 7.086,
+            "height_in": 4.65,
+            "crop": [
+              0.0,
+              0.0,
+              0.0,
+              0.0
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}

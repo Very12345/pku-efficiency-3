@@ -1,0 +1,125 @@
+{
+  "jobs": [
+    {
+      "exports": [
+        {
+          "filename": "slide-05.png",
+          "page": 5,
+          "sha256": "f5293cd3595956dc214c1b2289636d2ca68893f2cdfbd6045cf4b37a3978e2f1"
+        }
+      ],
+      "source_unchanged": true,
+      "input": "archived-deck.pptx",
+      "pages": 8,
+      "source_sha256": "1a425c45dcde085432a1c9e1ae01f801c80e97c4f29f09cad13577c066cefa8a",
+      "style": "archived"
+    },
+    {
+      "exports": [
+        {
+          "filename": "slide-01.png",
+          "page": 1,
+          "sha256": "c4b896b323863b1fc41607ee16f6cf6ca0e07877408330251e71e504db25decc"
+        },
+        {
+          "filename": "slide-02.png",
+          "page": 2,
+          "sha256": "c59c1b54845d2bf1cb4505459de4498cc2765b5ed25e475f4926c36f7f39e56a"
+        },
+        {
+          "filename": "slide-03.png",
+          "page": 3,
+          "sha256": "0f16b33d96cfe3b2cf6cb3d4605747a832e0007233e6f75225f622c0e6d21ce3"
+        },
+        {
+          "filename": "slide-04.png",
+          "page": 4,
+          "sha256": "00a243ac19c8f4d0096e8c34f3f0bb58aab1b850ef54049cd8b05a173d9c9acb"
+        },
+        {
+          "filename": "slide-05.png",
+          "page": 5,
+          "sha256": "da8e4ca78a208db9909a619432c90d4886e7d6d0cf13c2876d284d905cec76a9"
+        },
+        {
+          "filename": "slide-06.png",
+          "page": 6,
+          "sha256": "41dd8ecf8270a2ae58def6415e859daf310aac24c41774b54014ecdd82c9eb26"
+        },
+        {
+          "filename": "slide-07.png",
+          "page": 7,
+          "sha256": "d84f53b678aed39426ebb86402fadde5b9910317d97137533b1530d0fbdf602c"
+        },
+        {
+          "filename": "slide-08.png",
+          "page": 8,
+          "sha256": "b0631dfdb01c239dc3ebeeafdbd25d71d1be744793207b6f2eb78012d9358e9d"
+        }
+      ],
+      "source_unchanged": true,
+      "input": "academic-deck-journal.pptx",
+      "pages": 8,
+      "source_sha256": "cecc7cb02fb066ce062f74987b4a555b25d8f1c65dde170c82835fa288a3f8c9",
+      "style": "journal"
+    },
+    {
+      "exports": [
+        {
+          "filename": "slide-01.png",
+          "page": 1,
+          "sha256": "93eb66756389939bdd329decb184e2af1eb2340bb92dc41ae0d9b8d064b24d80"
+        },
+        {
+          "filename": "slide-02.png",
+          "page": 2,
+          "sha256": "78d39a0849ca43da892811cea1c675747e8b244a06284b2bf157888617ef745a"
+        },
+        {
+          "filename": "slide-03.png",
+          "page": 3,
+          "sha256": "7df4565cac9d0670546daac8d8b762e27e7a974297a0daad00b679894b9918e4"
+        },
+        {
+          "filename": "slide-04.png",
+          "page": 4,
+          "sha256": "e2fc1a56ba15297fa8a40243b63ae2513366e60c2cd138d8de721a53f627d755"
+        },
+        {
+          "filename": "slide-05.png",
+          "page": 5,
+          "sha256": "04c2bbdf27321b72a92b30c475970ca876b905b5be366ff2a4acb4f029636fb4"
+        },
+        {
+          "filename": "slide-06.png",
+          "page": 6,
+          "sha256": "9b22a33d27faa69e27710f7c09c0015e0d66626890d0de47cee762a8b4e36751"
+        },
+        {
+          "filename": "slide-07.png",
+          "page": 7,
+          "sha256": "9979d6947e18a487b99a4ff148db260cc38bfd37cd2ee53344d79e4bf390b841"
+        },
+        {
+          "filename": "slide-08.png",
+          "page": 8,
+          "sha256": "43f8f7ee4d6a2b2d20db960efa6884fd8290eff5c4f17100668c15d3df90a333"
+        }
+      ],
+      "source_unchanged": true,
+      "input": "academic-deck-screen.pptx",
+      "pages": 8,
+      "source_sha256": "834297cf744ab4c59a267f3f3d5f6b746992e53f2123e8fe8b113a75998e37e9",
+      "style": "screen"
+    }
+  ],
+  "dimensions": [
+    1600,
+    900
+  ],
+  "renderer": {
+    "version": "14.0",
+    "path": "D:\\Program Files\\Kingsoft\\WPS Office\\12.1.0.28488\\office6",
+    "name": "Microsoft PowerPoint"
+  }
+}

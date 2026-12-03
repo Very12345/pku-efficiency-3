@@ -1,0 +1,24 @@
+digraph research {
+graph [bgcolor="#F8F0DC",fontname="Microsoft YaHei",fontcolor="#193C64",fontsize="18",label="示例：CRISPR 文库筛选实验技术路线",labelloc="t",labeljust="c",pad="0.47",margin="0.11",rankdir="TB",ranksep="0.57",nodesep="0.43",splines="polyline",outputorder="edgesfirst"];
+node [fontname="Microsoft YaHei",fontsize="14",fontcolor="#193C64",color="#355E86",penwidth="1.15",shape="box",style="rounded,filled",fillcolor="#E8EDF4",margin="0.35,0.14",width="1.72"];
+edge [fontname="Microsoft YaHei",fontsize="12",fontcolor="#193C64",color="#244D78",penwidth="1.45",arrowhead="normal",arrowsize="0.71"];
+"E1" [id="entity-E1",label="1 · 设计并合成 gRNA 文库",tooltip="task.md §2.1",shape="box",style="rounded,filled",fillcolor="#E8EDF4",color="#355E86",group="route-spine"];
+"E2" [id="entity-E2",label="2 · 慢病毒包装与转导",tooltip="task.md §2.2",shape="box",style="rounded,filled",fillcolor="#E8EDF4",color="#355E86",group="route-spine"];
+"E3" [id="entity-E3",label="sgRNA 文库质粒",tooltip="task.md §2.1",shape="note",style="filled",fillcolor="#F3E0DB",color="#A63634",group=""];
+"E4" [id="entity-E4",label="3 · 药筛处理并富集耐药克隆",tooltip="task.md §3.1",shape="box",style="rounded,filled",fillcolor="#E8EDF4",color="#355E86",group="route-spine"];
+"E5" [id="entity-E5",label="药物化合物",tooltip="task.md §3.1",shape="note",style="filled",fillcolor="#F3E0DB",color="#A63634",group=""];
+"E6" [id="entity-E6",label="4 · 存活克隆扩增",tooltip="task.md §3.2",shape="box",style="rounded,filled",fillcolor="#E8EDF4",color="#355E86",group="route-spine"];
+"E7" [id="entity-E7",label="5 · 基因组 DNA 提取与 PCR 扩增\nsgRNA 区域",tooltip="task.md §4.1",shape="box",style="rounded,filled",fillcolor="#E8EDF4",color="#355E86",group="route-spine"];
+"E8" [id="entity-E8",label="6 · 高通量测序",tooltip="task.md §4.2",shape="box",style="rounded,filled",fillcolor="#E8EDF4",color="#355E86",group="route-spine"];
+"E9" [id="entity-E9",label="测序数据下机文件",tooltip="task.md §4.3",shape="note",style="filled",fillcolor="#F3E0DB",color="#A63634",group="route-spine"];
+"E10" [id="entity-E10",label="7 · 鉴别耐药相关靶基因",tooltip="task.md §5",shape="box",style="rounded,filled",fillcolor="#E8EDF4",color="#355E86",group="route-spine"];
+"E3" -> "E2" [id="relation-R1",label="",tooltip="R1 flow task.md §2.1-2.2",color="#244D78",fontcolor="#193C64",arrowhead="normal",style="solid",penwidth="1.45",weight="1"];
+"E1" -> "E2" [id="relation-R2",label="",tooltip="R2 flow task.md §2.1-2.2",color="#244D78",fontcolor="#193C64",arrowhead="normal",style="solid",penwidth="1.45",weight="12"];
+"E2" -> "E4" [id="relation-R3",label="",tooltip="R3 flow task.md §3.1",color="#244D78",fontcolor="#193C64",arrowhead="normal",style="solid",penwidth="1.45",weight="12"];
+"E5" -> "E4" [id="relation-R4",label="",tooltip="R4 flow task.md §3.1",color="#244D78",fontcolor="#193C64",arrowhead="normal",style="solid",penwidth="1.45",weight="1"];
+"E4" -> "E6" [id="relation-R5",label="",tooltip="R5 flow task.md §3.2",color="#244D78",fontcolor="#193C64",arrowhead="normal",style="solid",penwidth="1.45",weight="12"];
+"E6" -> "E7" [id="relation-R6",label="",tooltip="R6 flow task.md §4.1",color="#244D78",fontcolor="#193C64",arrowhead="normal",style="solid",penwidth="1.45",weight="12"];
+"E7" -> "E8" [id="relation-R7",label="",tooltip="R7 flow task.md §4.2",color="#244D78",fontcolor="#193C64",arrowhead="normal",style="solid",penwidth="1.45",weight="12"];
+"E8" -> "E9" [id="relation-R8",label="",tooltip="R8 flow task.md §4.3",color="#244D78",fontcolor="#193C64",arrowhead="normal",style="solid",penwidth="1.45",weight="12"];
+"E9" -> "E10" [id="relation-R9",label="",tooltip="R9 flow task.md §5",color="#244D78",fontcolor="#193C64",arrowhead="normal",style="solid",penwidth="1.45",weight="12"];
+}

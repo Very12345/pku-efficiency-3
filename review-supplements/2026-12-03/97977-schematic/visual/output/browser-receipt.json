@@ -1,0 +1,26 @@
+[
+  {
+    "file": "schematic-journal.svg",
+    "nodes": 6,
+    "edges": 5,
+    "nodeIdsVerified": true,
+    "edgeEndpointsVerified": true,
+    "outsideNode": [],
+    "edgeLabelOverlap": [],
+    "outsideCanvas": [],
+    "width": 435,
+    "height": 974
+  },
+  {
+    "file": "schematic-screen.svg",
+    "nodes": 6,
+    "edges": 5,
+    "nodeIdsVerified": true,
+    "edgeEndpointsVerified": true,
+    "outsideNode": [],
+    "edgeLabelOverlap": [],
+    "outsideCanvas": [],
+    "width": 1638,
+    "height": 235
+  }
+]

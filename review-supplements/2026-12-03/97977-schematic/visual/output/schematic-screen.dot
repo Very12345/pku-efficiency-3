@@ -1,0 +1,16 @@
+digraph research {
+graph [bgcolor="#F4E8CA",fontname="Microsoft YaHei",fontcolor="#123662",fontsize="20",label="NF-κB 激活示意 · 教学示例",labelloc="t",labeljust="c",pad="0.47",margin="0.11",rankdir="LR",ranksep="0.67",nodesep="0.47",splines="polyline",outputorder="edgesfirst"];
+node [fontname="Microsoft YaHei",fontsize="16",fontcolor="#123662",color="#285584",penwidth="1.15",shape="box",style="rounded,filled",fillcolor="#DAE5F2",margin="0.35,0.14",width="1.3"];
+edge [fontname="Microsoft YaHei",fontsize="14",fontcolor="#123662",color="#183D6B",penwidth="1.45",arrowhead="normal",arrowsize="0.71"];
+"E1" [id="entity-E1",label="TNF-α",tooltip="sources/figure03-note.md §3.1 L1",shape="box",style="rounded,filled",fillcolor="#DAE5F2",color="#285584",group=""];
+"E2" [id="entity-E2",label="TNFR1",tooltip="sources/figure03-note.md §3.1 L1",shape="box",style="rounded,filled",fillcolor="#DAE5F2",color="#285584",group=""];
+"E3" [id="entity-E3",label="TRADD",tooltip="sources/figure03-note.md §3.1 L2",shape="box",style="rounded,filled",fillcolor="#DAE5F2",color="#285584",group=""];
+"E4" [id="entity-E4",label="RIPK1",tooltip="sources/figure03-note.md §3.1 L2",shape="box",style="rounded,filled",fillcolor="#DAE5F2",color="#285584",group=""];
+"E5" [id="entity-E5",label="NF-κB",tooltip="sources/figure03-note.md §3.1 L3",shape="box",style="rounded,filled",fillcolor="#DAE5F2",color="#285584",group=""];
+"E6" [id="entity-E6",label="IL6",tooltip="sources/figure03-note.md §3.1 L4",shape="box",style="rounded,filled",fillcolor="#EFCFCA",color="#9F252A",group=""];
+"E1" -> "E2" [id="relation-R1",label="结合",tooltip="R1 binds sources/figure03-note.md §3.1 L1",color="#183D6B",fontcolor="#123662",arrowhead="empty",style="solid",penwidth="1.45",weight="1"];
+"E2" -> "E3" [id="relation-R2",label="招募",tooltip="R2 recruits sources/figure03-note.md §3.1 L2",color="#183D6B",fontcolor="#123662",arrowhead="normal",style="solid",penwidth="1.45",weight="1"];
+"E3" -> "E4" [id="relation-R3",label="招募",tooltip="R3 recruits sources/figure03-note.md §3.1 L2",color="#183D6B",fontcolor="#123662",arrowhead="normal",style="solid",penwidth="1.45",weight="1"];
+"E4" -> "E5" [id="relation-R4",label="激活",tooltip="R4 activates sources/figure03-note.md §3.1 L3",color="#9F252A",fontcolor="#9F252A",arrowhead="normal",style="solid",penwidth="2.1",weight="1"];
+"E5" -> "E6" [id="relation-R5",label="上调转录",tooltip="R5 upregulates-gene sources/figure03-note.md §3.1 L4",color="#9F252A",fontcolor="#9F252A",arrowhead="normal",style="solid",penwidth="1.45",weight="1"];
+}
