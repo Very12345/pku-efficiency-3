@@ -2,7 +2,7 @@
 
 科研示意图生成与编辑 · 原参评编号 **97977**
 
-[阅读补充说明（PDF）](supplement-97977.pdf)
+[阅读补充说明（PDF）](supplement-97977.pdf) · 12 页 · [可编辑文稿](review-manuscript.md)
 
 科研示意图里常有几个方框和箭头。读图的人需要知道哪两个对象发生了什么。教学示例里，TNF-α 结合受体 TNFR1，接着才有 TNFR1 招募衔接蛋白 TRADD。两条边紧挨着，只靠箭头的方向很难读出这一步的区别。 [教学材料](original/skill/examples/sources/figure03-note.md)
 

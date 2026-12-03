@@ -1,264 +1,1125 @@
 <!doctype html>
-<html lang="zh-CN">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>北大效率赛第三期 · 作品补充说明</title>
 <style>
   :root {
-    --paper: #f7ecd4;
-    --panel: #fff8e9;
-    --blue: #183956;
-    --muted: #486071;
-    --rose: #9a3c59;
-    --rose-soft: #f1d9dd;
-    --rule: #cdbba4;
-    color: var(--blue);
-    font: 11.15pt/1.72 "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
-    background: #e5ddd0;
+    --paper: #f7ecd4; --panel: #fff8e9; --blue: #183956; --muted: #40596a;
+    --rose: #9a3c59; --rose-soft: #f1d9dd; --rule: #cdbba4;
+    background: #e5ddd0; color: var(--blue);
+    font: 12.4pt/1.82 "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
   }
   * { box-sizing: border-box; }
-  html, body { margin: 0; padding: 0; }
+  html, body { margin: 0; }
   body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 2px; }
   .sheet {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    width: 210mm;
-    height: 296.65mm;
-    margin: 24px auto;
-    padding: 15mm 17mm 13mm;
-    background: var(--paper);
-    box-shadow: 0 2px 20px #20190e22;
+    width: 210mm; height: 296.6mm; padding: 16mm 19mm 13mm;
+    display: flex; flex-direction: column; position: relative; margin: 22px auto;
+    background: var(--paper); box-shadow: 0 2px 20px #20190e22;
   }
-  .sheet::before { content: ""; position: absolute; inset: 0 0 auto; height: 3mm; background: var(--blue); }
-  .sheet::after { content: ""; position: absolute; inset: 0 0 auto auto; width: 38mm; height: 3mm; background: var(--rose); }
-  .mast { display: flex; justify-content: space-between; gap: 8mm; align-items: baseline; padding-top: 1mm; color: var(--muted); font-size: 9pt; }
-  .mast strong { font-weight: 700; color: var(--blue); }
-  .mast span { color: var(--rose); font-weight: 650; }
-  h1, h2, h3, p, figure { margin: 0; }
-  h1 {
-    margin: 7mm 0 3.2mm;
-    font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
-    font-size: 27pt; font-weight: 760; line-height: 1.27; letter-spacing: -.02em;
+  .sheet::before, .sheet::after {
+    content: ""; position: absolute; inset: 0 0 auto; height: 3mm; background: var(--blue);
   }
-  .follow h1 { font-size: 23pt; margin-top: 7mm; }
-  .deck { color: var(--muted); font-size: 11.4pt; line-height: 1.65; margin-bottom: 4mm; }
-  h2 { margin: 5.2mm 0 1.2mm; font-size: 14.5pt; letter-spacing: -.025em; line-height: 1.3; }
-  h2::before { content: ""; display: inline-block; width: 3.2mm; height: 1.1mm; vertical-align: .24em; margin-right: 2.1mm; background: var(--rose); }
-  h3 { font-size: 10.8pt; margin-bottom: 1mm; line-height: 1.4; }
-  p + p { margin-top: 2.7mm; }
-  .process {
-    display: grid; grid-template-columns: repeat(3,minmax(0,1fr));
-    margin: 4.5mm 0 1mm; border: 1px solid var(--rule);
-    border-left: 1.1mm solid var(--rose); background: var(--panel);
+  .sheet::after { inset-inline-start: auto; width: 38mm; background: var(--rose); }
+  .mast, footer { display: flex; justify-content: space-between; align-items: baseline; gap: 6mm; }
+  .mast { color: var(--blue); font-size: 9.6pt; font-weight: 650; }
+  .mast span, footer b { color: var(--rose); }
+  .content { min-width: 0; }
+  h1 { margin: 14mm 0 8mm; font-size: 28pt; line-height: 1.27; letter-spacing: -.026em; }
+  .opening h1 { font-size: 34pt; margin-top: 15mm; }
+  p { margin: 0 0 6.2mm; }
+  .opening .content > p:first-of-type { color: var(--muted); font-size: 13.25pt; }
+  .content > :last-child { margin-bottom: 0; }
+  table {
+    width: 100%; border-collapse: collapse; margin: 8mm 0;
+    line-height: 1.6; font-size: 10.8pt; overflow-wrap: anywhere;
   }
-  .process div { padding: 2.7mm 3mm; }
-  .process div + div { border-left: 1px solid var(--rule); }
-  .process strong { display: block; font-size: 10pt; }
-  .process small { display: block; margin-top: .5mm; color: var(--muted); font-size: 8.7pt; line-height: 1.5; }
-  figure { margin-top: 4.7mm; }
-  .frame { display: flex; justify-content: center; align-items: center; padding: 2.1mm; background: var(--panel); border: 1px solid var(--rule); }
-  figure img { display: block; object-fit: contain; max-width: 100%; }
-  .wide img { width: 100%; max-height: 97mm; }
-  .diagram img { width: 100%; max-height: 65mm; }
-  figcaption { color: var(--muted); font-size: 9pt; line-height: 1.55; margin-top: 1.45mm; }
-  .side { display: grid; grid-template-columns: minmax(0,1.27fr) minmax(0,1fr); gap: 7mm; align-items: start; }
-  .side figure { margin-top: 5.3mm; }
-  .portrait img { width: 100%; max-height: 101mm; }
-  .narrow img { width: 100%; max-height: 96mm; }
-  .paired { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5mm; margin-top: 3mm; }
-  .paired figure { margin-top: 0; }
-  .paired img { width: 100%; max-height: 48mm; }
-  .band {
-    margin-top: 5mm; padding: 2.8mm 3.6mm; border-left: 1.1mm solid var(--rose);
-    background: var(--rose-soft); line-height: 1.58; font-size: 10.35pt;
+  th, td { text-align: left; padding: 3.3mm 3mm; vertical-align: top; border-bottom: 1px solid var(--rule); }
+  th { background: var(--blue); color: var(--panel); font-weight: 700; }
+  td:first-child { font-weight: 650; }
+  tr:nth-child(odd) td { background: #fff8e979; }
+  figure { margin: 8mm 0; min-width: 0; }
+  .frame {
+    padding: 2mm; background: var(--panel); border: 1px solid var(--rule);
+    display: grid; place-items: center;
   }
-  .ledger {
-    display: grid; grid-template-columns: repeat(3,minmax(0,1fr));
-    border-block: 1px solid var(--rule); padding: 2.5mm 0; margin-top: 3.4mm; gap: 2.5mm;
+  .frame img { display: block; width: 100%; max-height: 101mm; object-fit: contain; }
+  .tall img { max-height: 114mm; }
+  figcaption { color: var(--muted); font-size: 9.7pt; line-height: 1.62; margin-top: 2mm; }
+  .pair {
+    display: grid; grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start; gap: 5mm; margin: 8mm 0;
   }
-  .ledger div { min-width: 0; padding-left: 2.5mm; }
-  .ledger div + div { border-left: 1px solid var(--rule); }
-  .ledger strong { display: block; font-size: 14.2pt; font-variant-numeric: tabular-nums; line-height: 1.3; }
-  .ledger span { color: var(--muted); font-size: 8.8pt; line-height: 1.45; display: block; margin-top: .7mm; }
-  .links { margin-top: 3.2mm; font-size: 9pt; color: var(--muted); }
-  .trail { display: grid; grid-template-columns: 19mm 1fr 1.25fr; border-top: 1px solid var(--rule); margin-top: 3.2mm; font-size: 9.6pt; line-height: 1.45; }
-  .trail > div { border-bottom: 1px solid var(--rule); padding: 1.6mm 2mm; }
-  .trail strong { color: var(--rose); }
-  footer { margin-top: auto; display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid var(--rule); padding-top: 2.5mm; font-size: 8.6pt; color: var(--muted); line-height: 1.45; }
-  footer b { color: var(--rose); }
+  .pair figure { margin: 0; }
+  .pair .frame img { height: 66mm; }
+  .stack { display: grid; gap: 5mm; margin: 8mm 0; }
+  .stack figure { margin: 0; }
+  .stack .frame img { max-height: 69mm; }
+  .sources { font-size: 10pt; margin-top: 7mm; }
+  .reading {
+    padding: 3mm 4mm; border-left: 1mm solid var(--rose);
+    background: var(--rose-soft); font-size: 10.75pt; line-height: 1.68;
+  }
+  footer {
+    margin-top: auto; border-top: 1px solid var(--rule); padding-top: 2.8mm;
+    font-size: 9pt; color: var(--muted); line-height: 1.4;
+  }
   @page { size: A4; margin: 0; }
   @media print {
     :root { background: var(--paper); }
     .sheet { margin: 0; box-shadow: none; break-after: page; }
     .sheet:last-child { break-after: auto; }
   }
-  @media screen and (max-width: 800px) {
-    .sheet { width: 100%; min-height: 0; height: auto; margin: 0 0 13px; padding: 28px 18px 21px; }
-    h1 { font-size: 25px; }
-    .side { grid-template-columns: 1fr; gap: 0; }
-    .process { grid-template-columns: 1fr; }
-    .process div + div { border-left: 0; border-top: 1px solid var(--rule); }
-    .paired { grid-template-columns: 1fr; }
-    .paired img, .narrow img, .portrait img { max-height: 245px; }
-    footer { margin-top: 20px; }
+  @media screen and (max-width: 820px) {
+    .sheet { width: 100%; height: auto; padding: 26px 17px 21px; margin: 0 auto 12px; }
+    .mast { flex-wrap: wrap; }
+    h1, .opening h1 { font-size: 27px; margin: 20px 0 14px; }
+    .pair { grid-template-columns: 1fr; }
+    .pair .frame img { height: auto; max-height: 400px; }
+    footer { margin-top: 25px; }
   }
-</style>
-</head>
-<body>
-
-<section class="sheet">
-  <header class="mast"><strong>科研绘图和学术 PPT · 第三期补充说明</strong><span>实验装置与技术路线图</span></header>
-  <main class="content">
-    <h1>让装置与步骤都能<br>顺着图读下来</h1>
-    <p class="deck">一张实验图既要画出部件怎么连接，也要让读者知道实验做到哪一步、数据从哪里出来。</p>
-    <h2>同一份清单画出装置和步骤</h2>
-    <p>在冻干机示例里，样品进入主机，主机、冷阱和真空泵通过管路相接。程序从清单读取这些连接，把管路画成砖红虚线，把进样和产物流向画成深蓝箭头。沿虚线查设备，沿箭头追物料，两种连线都留着原编号和出处。</p>
-    <div class="process">
-      <div><strong>材料里找出处</strong><small>摘出装置名称、连接和步骤顺序。</small></div>
-      <div><strong>沿编号放进图</strong><small>绘图前为长标签换行，给连线留位置。</small></div>
-      <div><strong>打开成品核对</strong><small>浏览器检查节点、箭头和画布边缘。</small></div>
-    </div>
-    <figure class="diagram">
-      <div class="frame"><img src="101181-apparatus-route/visual/output/apparatus-screen.png" alt="冻干装置汇报图，虚线表示管路，箭头表示流向"></div>
-      <figcaption>冻干机装置教学示例 · 汇报版。样品、装置和产物的连接可在包内的清单中逐条核对。</figcaption>
-    </figure>
-    <p class="links"><a href="101181-apparatus-route/original/skill/SKILL.md">原技能与连接规则</a>　·　<a href="101181-apparatus-route/visual/input/apparatus.json">装置输入清单</a></p>
-  </main>
-  <footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 1 / 2</b></footer>
+</style></head><body>
+<section class="sheet opening" id="p101181-1">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>实验装置与技术路线图</span></header>
+<article class="content"><h1>让装置与步骤都能顺着图读下来</h1>
+<p>读一张实验图，常常要先弄清楚样品进了哪台仪器、几个部件怎么接，再找实验到哪一步会留下可以分析的数据。比如冻干装置图中，冷阱和真空泵之间画的是管路，主机指向冻干粉的箭头写的是产物去向。如果把它们全画成同一种线，读者就得回到方法段猜那根线的意思。</p>
+<p>我们把装置、样品、步骤和连线先记进一份清单，再用程序排版。清单可以逐条读，也能指明一条线对应原文哪一段。换画布时可以重新布线，审阅者仍能找到同一个部件或步骤。本次补充开发用冻干装置和文库筛选路线各排了期刊、汇报两套图，浏览器实际打开了四张成品。</p>
+<figure><div class="frame"><a href="101181-apparatus-route/visual/output/apparatus-screen.png"><img src="101181-apparatus-route/visual/output/apparatus-screen.png" alt="冻干装置汇报版。线上的短标签给出了进样、管路和产物去向。"></a></div><figcaption>冻干装置汇报版。线上的短标签给出了进样、管路和产物去向。</figcaption></figure>
+<p class="reading"><strong>阅读顺序</strong>　2–4 页讲图的分工、来源清单和程序结构。5–8 页展示案例、原图和修订。9–12 页记录人工反馈、测量、评分和复现入口。</p></article>
+<footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 1 / 12</b></footer>
 </section>
-
-<section class="sheet follow">
-  <header class="mast"><strong>第三期补充说明</strong><span>实验装置与技术路线图</span></header>
-  <main class="content">
-    <h1>沿着路线找回实验出处</h1>
-    <div class="side">
-      <div>
-        <h2>复核先从读图的人出发</h2>
-        <p>圆盘装置草稿把盘半径和支点到质心的距离用了同一个字母。复核时，我们回到论文，把固定的盘半径与会随运动变化的那段距离分别标清，也去掉了原文没有交代的色标半径。</p>
-        <p>原路线示例还有一个排版问题。长步骤名挤出了框，图例贴得太靠下。补充渲染先给文字留空间，再排箭头；期刊版收紧画幅，汇报版用阶段框指示步骤所在位置。</p>
-        <h2>人给出的修改依据</h2>
-        <p>分享前我要求把装置和测量过程拆开讲，并在实际图上复查标注和箭头。圆盘稿的尺寸反馈进入了复核清单。换到文库筛选示例，程序重新渲染后逐条核对连线的方向。</p>
-      </div>
-      <figure class="portrait">
-        <div class="frame"><img src="101181-apparatus-route/visual/output/route-screen.png" alt="文库筛选路线汇报版，包含三个研究阶段"></div>
-        <figcaption>路线教学示例 · 汇报版。完整尺寸随作品包提供。</figcaption>
-      </figure>
-    </div>
-    <div class="ledger">
-      <div><strong>10 / 9</strong><span>路线图保留的图元与连线</span></div>
-      <div><strong>6 / 5</strong><span>装置图保留的图元与连线</span></div>
-      <div><strong>4 张</strong><span>两套风格的浏览器复测图</span></div>
-    </div>
-    <p class="links">原参评成绩 74.33 分。<a href="https://play.bohrium.com/api/attempts/101181">正式评分回执</a>　·　<a href="101181-apparatus-route/visual/output/browser-receipt.json">起止点和画布检查</a></p>
-  </main>
-  <footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 2 / 2</b></footer>
+<section class="sheet" id="p101181-2">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>实验装置与技术路线图</span></header>
+<article class="content"><h1>装置图与技术路线图的阅读顺序</h1>
+<p>如果图只按实验顺序排列，读者能看到先放样品、再得到产物，却不一定看得出冷阱接在哪一段管路上。装置图上突出部件与物料的连接。阅读技术路线图时，可以先顺着带编号的步骤走，到分支处再看样本、资料或数据文件接进了哪里。</p>
+<table>
+<thead>
+<tr>
+<th>读者在图上找什么</th>
+<th>冻干装置例</th>
+<th>技术路线例</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>连接</td>
+<td>主机、冷阱、真空泵之间的管路</td>
+<td>用边的起点和终点定位步骤之间的关系</td>
+</tr>
+<tr>
+<td>物料与数据</td>
+<td>样品溶液进入主机，产物与冷凝水各有出口</td>
+<td>下机文件作为可追查的输出，单独占一框</td>
+</tr>
+<tr>
+<td>阅读起点</td>
+<td>先找进样线</td>
+<td>从编号 1 沿步骤读到鉴定阶段</td>
+</tr>
+</tbody>
+</table>
+<p>同一份清单里可以同时出现部件、步骤和资料。类别给排版提供依据。带编号的步骤按编号处理，样品框只写样品名。遇到步骤旁的材料输入，框内要容下材料名，箭头也要明确指出它接入了哪一步。程序读取连线的两端后才排位置，材料可以放在旁路上，主步骤仍有清楚的阅读顺序。</p></article>
+<footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 2 / 12</b></footer>
 </section>
-
-<section class="sheet">
-  <header class="mast"><strong>科研绘图和学术 PPT · 第三期补充说明</strong><span>论文转学术 PPT</span></header>
-  <main class="content">
-    <h1>让每页汇报都能回到论文</h1>
-    <p class="deck">读到一条主张时，讲者和听众能在该页找到它来自哪张图、哪张表或哪一节。</p>
-    <h2>把主张和出处一起排到页上</h2>
-    <p>听众问“这根柱子从哪个表里来的”时，讲者通常正停在图表页。原技能先从论文提炼页级主张，再把图表、页码和讲者备注放进页面规格。第 5 页的柱形图来自示例表，页下注明第 3 页的表和图，同一份出处表也能独立查看。</p>
-    <div class="process">
-      <div><strong>从论文锁定证据</strong><small>给图号、表号和引文记下页码。</small></div>
-      <div><strong>按页编排可编辑稿</strong><small>逐页匹配主张、素材与讲者备注。</small></div>
-      <div><strong>在放映时检查</strong><small>验图片框、刻度、页脚和文字边界。</small></div>
-    </div>
-    <figure class="wide">
-      <div class="frame"><img src="97973-paper-to-ppt/visual/output/screen/slide-05.png" alt="汇报式第五页，柱形图和论文出处可见"></div>
-      <figcaption>补充版第 5 页 · 汇报风格。标题、刻度和页尾出处均来自实际放映导出。</figcaption>
-    </figure>
-    <p class="links"><a href="97973-paper-to-ppt/visual/input/evidence_map.json">逐页出处表</a>　·　<a href="97973-paper-to-ppt/visual/input/materials/paper-mini.txt">包内教学材料</a></p>
-  </main>
-  <footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 1 / 2</b></footer>
+<section class="sheet" id="p101181-3">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>实验装置与技术路线图</span></header>
+<article class="content"><h1>一条进样线的出处</h1>
+<p>冷冻干燥案例的材料写到样品溶液置于主机搁板上。清单把它拆成两个对象和一条关系，把原文位置留在条目上。审阅时可以从图上的“进样”沿编号找到这三个字段，然后回到案例文字查进样方向。</p>
+<table>
+<thead>
+<tr>
+<th>编号</th>
+<th>图上内容</th>
+<th>清单中的依据</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>C1</td>
+<td>样品溶液</td>
+<td>冻干装置案例正文</td>
+</tr>
+<tr>
+<td>C2</td>
+<td>冻干机主机</td>
+<td>同一段正文中的主机搁板</td>
+</tr>
+<tr>
+<td>S1</td>
+<td>C1 → C2，进样</td>
+<td>flow 类别和案例正文定位</td>
+</tr>
+<tr>
+<td>S2</td>
+<td>C2 → C3，管路</td>
+<td>connect 类别和案例正文定位</td>
+</tr>
+</tbody>
+</table>
+<p>主机到冷阱那条线也有起点和终点，类别却是管路。单凭箭头外形，设备连接容易被读成样品流向。补充图把管路画成砖红虚线并写明“管路”，进样线直接写“进样”。原技能的证据记录还带有引文、位置和材料校验值，可以从成品追查生成时读到的文件。</p>
+<p class="sources"><a href="101181-apparatus-route/visual/input/apparatus.json">冻干装置清单</a> · <a href="101181-apparatus-route/original/skill/assets/connection_rules.json">原包连接规则</a></p></article>
+<footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 3 / 12</b></footer>
 </section>
-
-<section class="sheet follow">
-  <header class="mast"><strong>第三期补充说明</strong><span>论文转学术 PPT</span></header>
-  <main class="content">
-    <h1>模板裁切为什么要在放映时查</h1>
-    <h2>修图框时保住刻度与标注</h2>
-    <p>第 5 页的图像原本已经嵌在 PPTX 中，那一页的图片框高度却是零。恢复图框后，模板还会沿两侧裁掉图像。补充版按自然比例重新放置图表，关闭四边裁切，并把出处放在图片区下方。期刊版收紧文字间距，汇报版放大标题和正文，两版沿用同一张图和同一套出处。</p>
-    <h2>人决定什么能出现在汇报页上</h2>
-    <p>我要求用真演示文件复查刻度、图例和页底，再按分享时长收敛讲稿。修改时只调整页面布局和显示，把原来能编辑的文字、表格、图片和备注留给后续讲解。把来源放在页面上，现场核对就不用跳到讲稿或最后一页。</p>
-    <div class="paired">
-      <figure>
-        <div class="frame"><img src="97973-paper-to-ppt/visual/output/journal/slide-04.png" alt="期刊风格的结果表页"></div>
-        <figcaption>期刊版 · 结果表页</figcaption>
-      </figure>
-      <figure>
-        <div class="frame"><img src="97973-paper-to-ppt/visual/output/screen/slide-04.png" alt="汇报风格的结果表页"></div>
-        <figcaption>汇报版 · 结果表页</figcaption>
-      </figure>
-    </div>
-    <div class="ledger">
-      <div><strong>16 页</strong><span>WPS 演示实际导出的两套成品</span></div>
-      <div><strong>6 页</strong><span>每套有可见出处的正文页</span></div>
-      <div><strong>0 裁切</strong><span>第 5 页图表的四边裁切值</span></div>
-    </div>
-    <p class="links">原参评成绩 79.67 分。<a href="https://play.bohrium.com/api/attempts/97973">正式评分回执</a>　·　<a href="97973-paper-to-ppt/visual/output/office-receipt.json">实际放映导出记录</a></p>
-  </main>
-  <footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 2 / 2</b></footer>
+<section class="sheet" id="p101181-4">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>实验装置与技术路线图</span></header>
+<article class="content"><h1>原参评技能的程序分工</h1>
+<p>原技能先读案例正文和任务要求。面对自由文本，gain_evidence.py 把可落在图上的对象和关系记入证据文件。结构化输入也进入清单，后续渲染便可以沿用同一套编号。生成时先求文字行数、图框和连线坐标，再写可编辑 SVG。PNG、PDF 预览共用这份布局。</p>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>负责文件</th>
+<th>交给下一步的内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>读材料与证据</td>
+<td>main.py、gain_evidence.py</td>
+<td>对象、关系、出处与引文</td>
+</tr>
+<tr>
+<td>规则与布局</td>
+<td>connection_rules.json、layout.json</td>
+<td>关系类别、图框和连线坐标</td>
+</tr>
+<tr>
+<td>绘图与导出</td>
+<td>原包渲染与导出脚本</td>
+<td>分层 SVG、PNG、PDF</td>
+</tr>
+<tr>
+<td>交付核查</td>
+<td>svg_verify.py、check.py</td>
+<td>检查记录和 result.json</td>
+</tr>
+</tbody>
+</table>
+<p>编辑请求可以通过编号指定修改范围。同名编号在清单上更新，新内容另用编号。这样能追查一次修改涉及哪些部件和线。补充开发沿用这种分工，另外从清单生成能用 Graphviz 处理的绘图源文件，保留两套风格的可编辑输出。</p>
+<p class="sources"><a href="101181-apparatus-route/original/skill/SKILL.md">原参评版 SKILL.md</a> · <a href="101181-apparatus-route/original/skill/references/OUTPUT_CONTRACT.md">交付字段</a></p></article>
+<footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 4 / 12</b></footer>
 </section>
-
-<section class="sheet">
-  <header class="mast"><strong>科研绘图和学术 PPT · 第三期补充说明</strong><span>科研示意图生成与编辑</span></header>
-  <main class="content">
-    <h1>让科研示意图把关系说清楚</h1>
-    <p class="deck">改完一个标签，仍能沿着编号核对箭头连了谁、表达什么、根据哪句话。</p>
-    <h2>先把每条线说清楚</h2>
-    <p>教学示例里，TNF-α 结合受体 TNFR1，TNFR1 随后招募 TRADD。读者顺着两根箭头走时，要在第一根箭头旁看到“结合”，在第二根看到“招募”。原技能先给每条关系记录起点、终点、动作和出处，再根据这份清单布置图形。</p>
-    <div class="process">
-      <div><strong>整理原文</strong><small>记下对象、关系和出处。</small></div>
-      <div><strong>换成可编辑图稿</strong><small>关系编号随箭头保留。</small></div>
-      <div><strong>核对实际可见的字</strong><small>同时查画布、箭头端点与标签。</small></div>
-    </div>
-    <figure class="diagram">
-      <div class="frame"><img src="97977-schematic/visual/output/schematic-screen.png" alt="汇报式示意图，标出结合、招募、激活和上调转录"></div>
-      <figcaption>汇报版横图 · 蓝色标记结合和招募，红色标记激活与上调转录。</figcaption>
-    </figure>
-    <div class="trail" aria-label="图中关系举例">
-      <div><strong>R1</strong></div><div>结合</div><div>TNF-α → TNFR1</div>
-      <div><strong>R2</strong></div><div>招募</div><div>TNFR1 → TRADD</div>
-      <div><strong>R4</strong></div><div>激活</div><div>RIPK1 → NF-κB</div>
-      <div><strong>R5</strong></div><div>上调转录</div><div>NF-κB → IL6</div>
-    </div>
-    <p class="links"><a href="97977-schematic/original/skill/examples/sources/figure03-note.md">示例原文</a>　·　<a href="97977-schematic/visual/input/schematic.json">关系编号、出处与文字清单</a></p>
-  </main>
-  <footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 1 / 2</b></footer>
+<section class="sheet" id="p101181-5">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>实验装置与技术路线图</span></header>
+<article class="content"><h1>冻干图里的管路和产物</h1>
+<p>这张图里最容易误读的是冷阱附近。冷阱跟真空泵之间画了一段管路，冷阱又向下连到冷凝水，短标签写“凝华”。主机也有一条线去往冻干粉。把产物放到不同连线的末端后，读者可以从图上分别追查这两处输出。</p>
+<div class="pair"><figure><div class="frame"><a href="101181-apparatus-route/visual/output/apparatus-journal.png"><img src="101181-apparatus-route/visual/output/apparatus-journal.png" alt="期刊版采用纵向布局，便于放进较窄的版面。"></a></div><figcaption>期刊版采用纵向布局，便于放进较窄的版面。</figcaption></figure><figure><div class="frame"><a href="101181-apparatus-route/visual/output/apparatus-screen.png"><img src="101181-apparatus-route/visual/output/apparatus-screen.png" alt="汇报版横向展开，给进样和装置支路留出空间。"></a></div><figcaption>汇报版横向展开，给进样和装置支路留出空间。</figcaption></figure></div>
+<p>两套输出各有 6 个图框、5 条线。SVG 中保留对象编号和连线编号，浏览器复核了每条线的起点和终点。评委可以先看两条管路和两条产物支路，再用成品里的标记查到清单原项。</p></article>
+<footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 5 / 12</b></footer>
 </section>
-
-<section class="sheet follow">
-  <header class="mast"><strong>第三期补充说明</strong><span>科研示意图生成与编辑</span></header>
-  <main class="content">
-    <h1>换了布局，怎么核对关系</h1>
-    <div class="side">
-      <div>
-        <h2>先改含义，再改画面</h2>
-        <p>分享用的圆盘稿把两个位置写得容易混淆。实验室坐标的支点固定在 O，圆盘上实际碰到轮子的材料点会更换。我要求回到论文查这两个位置，再看草稿箭头指向哪里。复核也把上升、翻倒和下落画成同一周期里的几个阶段。</p>
-        <h2>用同一份清单换版式</h2>
-        <p>这次用另一个包内示例核验换版式。期刊版纵排，汇报版横排。两套图都把关系名写在线边，箭头两端和原出处按编号保存。浏览器打开矢量图后，再逐条对照实际画出的起点、终点和标签边界。</p>
-        <div class="band">复核时可先改一根线的动作词，再沿该线核对两侧对象。换版式后继续凭编号回查。</div>
-      </div>
-      <figure class="narrow">
-        <div class="frame"><img src="97977-schematic/visual/output/schematic-journal.png" alt="期刊版纵排图，保留六个图元和五条关系"></div>
-        <figcaption>期刊版纵图。图内关系与横图按编号对应。</figcaption>
-      </figure>
-    </div>
-    <div class="ledger">
-      <div><strong>6 个</strong><span>两套图保留的对象</span></div>
-      <div><strong>5 条</strong><span>两套图保留的关系</span></div>
-      <div><strong>2 种</strong><span>完成实际浏览器检查的排法</span></div>
-    </div>
-    <p class="links">原参评成绩 78.33 分。<a href="https://play.bohrium.com/api/attempts/97977">正式评分回执</a>　·　<a href="97977-schematic/visual/output/browser-receipt.json">箭头起止与文字边界检查</a></p>
-  </main>
-  <footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 2 / 2</b></footer>
+<section class="sheet" id="p101181-6">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>实验装置与技术路线图</span></header>
+<article class="content"><h1>技术路线中的数据出口</h1>
+<p>技术路线样例有 7 个带编号的步骤。版面上另外留出 3 个框，分别表示两项材料和一项数据文件。比如步骤 6“高通量测序”之后有一个下机文件框。读者从这个框接着读到最终的鉴定步骤，也能直接指出后续分析依赖哪份文件。</p>
+<figure class="tall"><div class="frame"><a href="101181-apparatus-route/visual/output/route-screen.png"><img src="101181-apparatus-route/visual/output/route-screen.png" alt="汇报版保留文库构建、筛选、鉴定三个阶段标题。编号放在框内，资料和步骤使用可辨识的形状。"></a></div><figcaption>汇报版保留文库构建、筛选、鉴定三个阶段标题。编号放在框内，资料和步骤使用可辨识的形状。</figcaption></figure>
+<p>补充程序沿用原参评案例的布局清单，读出编号、类别、文字和出处后重新布图。复核时把 R8 两端与输入清单相比，可以定位“高通量测序 → 测序数据下机文件”这一条。<a href="101181-apparatus-route/visual/input/route.json">路线清单</a></p></article>
+<footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 6 / 12</b></footer>
 </section>
-
-</body>
-</html>
+<section class="sheet" id="p101181-7">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>实验装置与技术路线图</span></header>
+<article class="content"><h1>长标签和画布下沿的修正</h1>
+<p>归档图里的步骤 5 标签很长，横排时文字伸出了框，底部图例也贴近画布边缘。把整张图缩小会连短标签也一起缩，投影时更难读。补充程序先把长标签分行，再按文字需要的尺寸给方框留内边距，图的外边距随排版生成。</p>
+<div class="pair"><figure><div class="frame"><a href="101181-apparatus-route/evidence/archived-route.png"><img src="101181-apparatus-route/evidence/archived-route.png" alt="归档路线图。可以对照步骤 5 的标签和画布底部。"></a></div><figcaption>归档路线图。可以对照步骤 5 的标签和画布底部。</figcaption></figure><figure><div class="frame"><a href="101181-apparatus-route/visual/output/route-journal.png"><img src="101181-apparatus-route/visual/output/route-journal.png" alt="补充期刊版。保留步骤 5 的完整文字，编号与内容一同进入图框。"></a></div><figcaption>补充期刊版。保留步骤 5 的完整文字，编号与内容一同进入图框。</figcaption></figure></div>
+<p>布局调整之后，跨阶段的箭头仍要指向原来的步骤。程序先校对 SVG 中连线的两端，再用 Chrome 量文字和图框的实际边界。两套路线图的检查记录都列出 10 个节点和 9 条边，文字越框与画布越界的记录均为空。</p></article>
+<footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 7 / 12</b></footer>
+</section>
+<section class="sheet" id="p101181-8">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>实验装置与技术路线图</span></header>
+<article class="content"><h1>两套风格的字号、间距和图形</h1>
+<p>论文里的图缩到栏宽后，材料框和数据框的形状能给读者多一个辨识线索，所以期刊预设保留了紧凑的分支和间距。投影时读者可以先找大标题和编号，汇报预设把基础字号从 14 提到 16，并给相邻层级和图框留出更多空间。路线图中的三个阶段加了边界，主线走向仍来自原清单。</p>
+<table>
+<thead>
+<tr>
+<th>排版决定</th>
+<th>当前处理</th>
+<th>可核对的例子</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>长文本先换行</td>
+<td>汇报预设更早分行，图框保留内边距</td>
+<td>两份路线图的步骤 5</td>
+</tr>
+<tr>
+<td>装置换布局</td>
+<td>汇报版横排，期刊版纵排</td>
+<td>两份 SVG 的节点编号和关系端点</td>
+</tr>
+<tr>
+<td>管路单列</td>
+<td>线旁写管路，配砖红虚线</td>
+<td>冻干装置的 S2、S3</td>
+</tr>
+<tr>
+<td>阶段可查</td>
+<td>路线汇报版用阶段框分组</td>
+<td>文库构建、筛选、鉴定</td>
+</tr>
+</tbody>
+</table>
+<p>样式参数集中在 render.mjs。改颜色、字号和间距时只调整预设，开发包里只需维护一份连接清单。配色变了，仍能按编号核对接线。</p>
+<p class="sources"><a href="101181-apparatus-route/visual/render.mjs">版式代码</a> · <a href="101181-apparatus-route/visual/output/render-receipt.json">布局留档记录</a></p></article>
+<footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 8 / 12</b></footer>
+</section>
+<section class="sheet" id="p101181-9">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>实验装置与技术路线图</span></header>
+<article class="content"><h1>人工复核怎样改进圆盘图</h1>
+<p>准备分享时，我要求回到圆盘论文核对装置与测量步骤，并打开实际导出的图检查图例、说明文字与连线。圆盘草稿把盘的半径和支点到质心的距离都标成了 R。读者顺着图会把后一项也当成固定值。回查原文后，我们分别写清这两个量，并从说明去掉原文没有给出的色标布置半径。</p>
+<table>
+<thead>
+<tr>
+<th>反馈</th>
+<th>修改落点</th>
+<th>读图时能避免的混淆</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>两段距离用了同一个记号</td>
+<td>清单和图注</td>
+<td>把随运动变化的距离读成圆盘尺寸</td>
+</tr>
+<tr>
+<td>草稿替色标补了半径</td>
+<td>清单参数和图面标注</td>
+<td>把推测数值当成论文报告的参数</td>
+</tr>
+<tr>
+<td>装置动作和测量步骤混在一起</td>
+<td>页面分组和箭头说明</td>
+<td>把相机记录的步骤读成装置驱动的一部分</td>
+</tr>
+</tbody>
+</table>
+<p>人工审核先查文字的科学含义，再查画面。后续复测分别选择保留设备连接和路线关系的案例。若清单里一句话已经写错，程序会把错句原样画出来。这样的修改必须回到有出处的条目。</p></article>
+<footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 9 / 12</b></footer>
+</section>
+<section class="sheet" id="p101181-10">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>实验装置与技术路线图</span></header>
+<article class="content"><h1>浏览器核查的五个项目</h1>
+<p>一份 SVG 可以正常打开，字仍可能压在边缘上。浏览器检查以实际显示范围为准，取文字和图框的包围盒，找出超出框的文字。连线标签另查一次，确定它是否压到节点。最后把全部可见内容和画布相比，长标签和标题都计入。</p>
+<table>
+<thead>
+<tr>
+<th>检查对象</th>
+<th>检查动作</th>
+<th>回执字段</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图框编号</td>
+<td>比对 SVG 的标识和输入清单</td>
+<td>nodeIdsVerified</td>
+</tr>
+<tr>
+<td>连线起止</td>
+<td>按关系编号核对两端和方向</td>
+<td>edgeEndpointsVerified</td>
+</tr>
+<tr>
+<td>图框与文字</td>
+<td>比较文字边界和图框边界</td>
+<td>outsideNode</td>
+</tr>
+<tr>
+<td>连线标签</td>
+<td>查标签包围盒是否与图框相交</td>
+<td>edgeLabelOverlap</td>
+</tr>
+<tr>
+<td>画布</td>
+<td>查可见对象有无超出输出范围</td>
+<td>outsideCanvas</td>
+</tr>
+</tbody>
+</table>
+<p>本次使用 Chrome 和 Microsoft YaHei 留下记录，并导出了用于文档的 PNG。遇到外观疑点时，可以先看 PNG，再在对应 SVG 里找到相关编号。</p>
+<p class="sources"><a href="101181-apparatus-route/visual/browser-check.cjs">浏览器检查程序</a> · <a href="101181-apparatus-route/visual/output/browser-receipt.json">浏览器回执</a></p></article>
+<footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 10 / 12</b></footer>
+</section>
+<section class="sheet" id="p101181-11">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>实验装置与技术路线图</span></header>
+<article class="content"><h1>参评结果与补充复测</h1>
+<p>平台原参评编号为 <strong>101181</strong>，回执为 <strong>74.33 分</strong>。补充复测用案例清单核对生成后的图，考察换版式后图框编号和连线起止是否相同，以及显示范围是否完整。</p>
+<table>
+<thead>
+<tr>
+<th>案例</th>
+<th>画法</th>
+<th>每张图框 / 连线</th>
+<th>浏览器检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>冻干装置</td>
+<td>期刊、汇报</td>
+<td>6 / 5</td>
+<td>两张通过</td>
+</tr>
+<tr>
+<td>文库筛选路线</td>
+<td>期刊、汇报</td>
+<td>10 / 9</td>
+<td>两张通过</td>
+</tr>
+</tbody>
+</table>
+<p>原参评版还留有独立的复现记录。它跨四个工作目录和多个 Python 哈希种子发起了八次运行，对产物逐件计算 SHA-256。记录把环境与写入设置造成的文件差异逐项追到原因，按文档配置稳定化后，列入对照的 7 件产物字节一致。补充的浏览器复测留下了换样式后的字、线和连接记录。两份证据随包保存。</p>
+<p class="sources"><a href="https://play.bohrium.com/api/attempts/101181">平台评测回执</a> · <a href="101181-apparatus-route/original/skill/references/DETERMINISM.md">原包复现记录</a> · <a href="101181-apparatus-route/visual/output/browser-receipt.json">补充浏览器记录</a></p></article>
+<footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 11 / 12</b></footer>
+</section>
+<section class="sheet" id="p101181-12">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>实验装置与技术路线图</span></header>
+<article class="content"><h1>作品包与复现入口</h1>
+<p>评委可以先打开两种风格的 PNG，再用文本编辑器查对应 SVG 或 DOT 中的节点。核对原参评内容时，original/identity.json 给出原归档的 SHA-256 和 49 个已发布技能文件的逐文件校验值。</p>
+<table>
+<thead>
+<tr>
+<th>目录</th>
+<th>可以直接核对的材料</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>original/skill/</td>
+<td>原版指令、连接规则、输出约定和案例</td>
+</tr>
+<tr>
+<td>evidence/</td>
+<td>原参评案例保存的路线图</td>
+</tr>
+<tr>
+<td>visual/input/</td>
+<td>冻干装置与文库筛选的结构化清单</td>
+</tr>
+<tr>
+<td>visual/output/</td>
+<td>两类图的 DOT、SVG、PNG 和检查记录</td>
+</tr>
+</tbody>
+</table>
+<p>进入 visual/ 后执行 npm ci，再运行 node render.mjs。浏览器检查的环境变量和命令列在开发包说明中。可以先查冻干装置的 S2 管路，再看路线图的步骤 5 和 R8。用编号在清单与成品之间往返一次，就能看到修正文字位置时保留下来的连接关系。</p>
+<p class="sources"><a href="101181-apparatus-route/visual/README.md">开发包复现说明</a> · <a href="101181-apparatus-route/original/identity.json">原参评文件校验表</a></p></article>
+<footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 12 / 12</b></footer>
+</section>
+<section class="sheet opening" id="p97973-1">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>论文转学术 PPT</span></header>
+<article class="content"><h1>让每页汇报都能回到论文</h1>
+<p>听众问“这根柱子从哪个表里来的”时，讲者通常还在结果页。如果答案藏在参考文献页，讲者就要切出放映找原文。我们把每页要讲的主张和它所依据的图、表、原文页码写在一起，再交给程序排成可编辑的 PPT。</p>
+<p>教学案例的第 5 页曾经只剩标题和说明文字。图片确实已经写进 PPTX，图框高度却是零。补充开发恢复了图框，清除了模板沿用下来的裁切，并把重建图的出处放到图下。随后用 WPS 演示导出两套成品，画面里能同时看到柱子、刻度和图源。</p>
+<figure><div class="frame"><a href="97973-paper-to-ppt/visual/output/screen/slide-05.png"><img src="97973-paper-to-ppt/visual/output/screen/slide-05.png" alt="汇报风格的第 5 页。每根柱子来自教学材料的主表，图下保留出处。"></a></div><figcaption>汇报风格的第 5 页。每根柱子来自教学材料的主表，图下保留出处。</figcaption></figure>
+<p class="reading"><strong>阅读顺序</strong>　2–4 页讲论文怎么拆成页面。5–8 页对照图片、表格与两套风格。9–12 页记录反馈、复测结果和开发包入口。</p></article>
+<footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 1 / 12</b></footer>
+</section>
+<section class="sheet" id="p97973-2">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>论文转学术 PPT</span></header>
+<article class="content"><h1>从问题页排到证据页</h1>
+<p>论文的背景、方法和结果各有一整节。报告是一页接一页讲，听众刚听完问题，就需要知道方法多用了哪份信息。我们先安排“问题、方法、证据、结论、局限”的页序，然后再选每页承担的说法。代码评审教学例先说明评语缺项目背景，再展示怎样引入相似的历史评语，最后拿主表和重建图说明不同设置的效果。</p>
+<table>
+<thead>
+<tr>
+<th>成品页</th>
+<th>当页讲的内容</th>
+<th>原文定位</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>评语缺少项目上下文</td>
+<td>引言，第 1 页</td>
+</tr>
+<tr>
+<td>3</td>
+<td>索引、检索和生成三个阶段</td>
+<td>方法，第 2 页</td>
+</tr>
+<tr>
+<td>4</td>
+<td>各设置的主表结果</td>
+<td>表 1，第 3 页</td>
+</tr>
+<tr>
+<td>5</td>
+<td>指标随检索量变化</td>
+<td>重建数字来自表 1，第 3 页</td>
+</tr>
+<tr>
+<td>6–7</td>
+<td>结论和材料已列出的局限</td>
+<td>第 4 页</td>
+</tr>
+</tbody>
+</table>
+<p>封面和收尾也保留在可编辑的演示文件里。内容页每个说法有自己的证据位置，重排时可先移动对应页面，再核对来源是否还随该页出现。</p>
+<p class="sources"><a href="97973-paper-to-ppt/visual/input/evidence_map.json">页级证据映射</a> · <a href="97973-paper-to-ppt/visual/input/materials/paper-mini.txt">教学材料</a></p></article>
+<footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 2 / 12</b></footer>
+</section>
+<section class="sheet" id="p97973-3">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>论文转学术 PPT</span></header>
+<article class="content"><h1>把一组数字搬到第 5 页</h1>
+<p>教学材料的表 1 按处理方式列出多项指标。第 5 页要讲的是检索条数改变后 ROUGE-L F1 的变化，所以绘图时只抄取这一列，保留四个条件的顺序。读者在第 4 页仍可查到其他列。</p>
+<table>
+<thead>
+<tr>
+<th>表 1 的设置</th>
+<th style="text-align: right;">用于第 5 页的 ROUGE-L F1</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Baseline（无检索）</td>
+<td style="text-align: right;">0.612</td>
+</tr>
+<tr>
+<td>k = 1</td>
+<td style="text-align: right;">0.638</td>
+</tr>
+<tr>
+<td>k = 5</td>
+<td style="text-align: right;">0.695</td>
+</tr>
+<tr>
+<td>k = 10</td>
+<td style="text-align: right;">0.681</td>
+</tr>
+</tbody>
+</table>
+<p>读图时，第三根柱子最高，第四根比第三根低。纸面上的 Fig. 1 讲的是检索器的 precision-at-k。它和表 1 的 ROUGE-L F1 容易在一个页脚里被读成同一组数据。复核时，重建图上四根柱子的数值以表 1 为准。图源行与证据表提供原文位置，便于把两种指标逐个分清。这组数字来自包内合成教学材料，展示的是如何选数、画图、保留出处。</p>
+<p class="sources"><a href="97973-paper-to-ppt/visual/input/materials/paper-mini.txt">材料第 3 页及表 1</a> · <a href="97973-paper-to-ppt/visual/input/deck-spec.json">页面规格</a></p></article>
+<footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 3 / 12</b></footer>
+</section>
+<section class="sheet" id="p97973-4">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>论文转学术 PPT</span></header>
+<article class="content"><h1>从论文素材到可编辑文件</h1>
+<p>原参评技能把“这一页讲什么”写进 deck-spec，再把模板、图表和备注交给生成程序。页面规格在排版前检查，方便在画图前发现缺失的主张或证据。画好的图表能嵌入 PPTX，标题、正文和表格保留演示软件可以编辑的对象。</p>
+<table>
+<thead>
+<tr>
+<th>文件</th>
+<th>作用</th>
+<th>可见产物</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>assetkit.py</td>
+<td>定位论文文字与图表，按表格数字重建图</td>
+<td>抽取材料和图表素材</td>
+</tr>
+<tr>
+<td>spec_lint.py</td>
+<td>逐项校对页级主张、证据和结构</td>
+<td>可供生成的页面规格</td>
+</tr>
+<tr>
+<td>deckgen.py、ooxml_kit.py</td>
+<td>套模板、写页面、编排图表和讲者备注</td>
+<td>分层命名的 PPTX</td>
+</tr>
+<tr>
+<td>export_check.py、check_contract.py</td>
+<td>核查演示文档结构和交付字段</td>
+<td>导出回执与 result.json</td>
+</tr>
+</tbody>
+</table>
+<p>补充开发从已修好的教学候选读入，保留每页文字、表格内容、内嵌媒体和备注，然后套两种版式。修改字体与页脚时，可以用逐页比对查是否意外删掉了内容。</p>
+<p class="sources"><a href="97973-paper-to-ppt/original/skill/SKILL.md">原参评版 SKILL.md</a> · <a href="97973-paper-to-ppt/original/skill/references/layer-naming.md">对象命名约定</a></p></article>
+<footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 4 / 12</b></footer>
+</section>
+<section class="sheet" id="p97973-5">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>论文转学术 PPT</span></header>
+<article class="content"><h1>第 5 页为什么没有显示柱形图</h1>
+<p>归档 PPTX 的第 5 页已嵌入图像，原图框却只有 4.909 英寸宽，高度为零。打开文件可以看到页标题，媒体也能从容器里检出，但放映画面没有图。修订先建出有面积的图框，再用源图比例适配到留好的图片区。图框最后约为 7.086 × 4.65 英寸。</p>
+<div class="pair"><figure><div class="frame"><a href="97973-paper-to-ppt/visual/output/archived/slide-05.png"><img src="97973-paper-to-ppt/visual/output/archived/slide-05.png" alt="同输入归档版的第 5 页。媒体存在，放映区却没有柱形图。"></a></div><figcaption>同输入归档版的第 5 页。媒体存在，放映区却没有柱形图。</figcaption></figure><figure><div class="frame"><a href="97973-paper-to-ppt/visual/output/screen/slide-05.png"><img src="97973-paper-to-ppt/visual/output/screen/slide-05.png" alt="补充汇报版。同一张图占回图片区，坐标轴、标签和来源行可见。"></a></div><figcaption>补充汇报版。同一张图占回图片区，坐标轴、标签和来源行可见。</figcaption></figure></div>
+<p>原框的左右裁切各为 0.0625。恢复高度后，如果沿用裁切，图的边缘仍会少一段，纵轴刻度容易受影响。补充版把四边裁切设为 0，再用演示软件导出第 5 页确认。</p>
+<p class="sources"><a href="97973-paper-to-ppt/visual/output/build-receipt.json">尺寸和裁切检查</a></p></article>
+<footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 5 / 12</b></footer>
+</section>
+<section class="sheet" id="p97973-6">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>论文转学术 PPT</span></header>
+<article class="content"><h1>正文、图注和讲者备注</h1>
+<p>画面里的文字放映时一直可见，所以页面主体保留听众需要当场看的内容。图下的来源行很短，可以直接报出表号和页数。备注给讲者放讲解顺序、过渡句与需要解释的术语。分享时反馈讲稿按给定时长另行收敛，这项调整可以单独做在备注中。</p>
+<figure><div class="frame"><a href="97973-paper-to-ppt/visual/output/screen/slide-04.png"><img src="97973-paper-to-ppt/visual/output/screen/slide-04.png" alt="汇报版第 4 页。左侧给听众一个读表提示，右侧仍是可编辑的主表。"></a></div><figcaption>汇报版第 4 页。左侧给听众一个读表提示，右侧仍是可编辑的主表。</figcaption></figure>
+<p>例如第 4 页用于快速浏览主表。第 5 页只把其中一列画出来，腾出区域讲走势。如果听众想查 0.695 来自哪一行，可以往前一页看主表，也可以顺着图底的表 1 定位回教学材料。两页各有明确的查找入口，讲者可以继续留在当前结果的附近。</p></article>
+<footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 6 / 12</b></footer>
+</section>
+<section class="sheet" id="p97973-7">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>论文转学术 PPT</span></header>
+<article class="content"><h1>同一张表的两个版面</h1>
+<p>期刊风格页使用较浅的底色和稍紧的标题，为边读边查表的读者留空间。汇报风格加大标题并拉开正文行距，使前排之外的观众能更快找到表题。两种风格在表格中都留着原字段和数字，页级证据仍能从截图和映射表交叉核对。</p>
+<div class="pair"><figure><div class="frame"><a href="97973-paper-to-ppt/visual/output/journal/slide-04.png"><img src="97973-paper-to-ppt/visual/output/journal/slide-04.png" alt="期刊风格第 4 页。表格和原文来源出现在同一画面。"></a></div><figcaption>期刊风格第 4 页。表格和原文来源出现在同一画面。</figcaption></figure><figure><div class="frame"><a href="97973-paper-to-ppt/visual/output/screen/slide-04.png"><img src="97973-paper-to-ppt/visual/output/screen/slide-04.png" alt="汇报风格第 4 页。标题更大，查表提示和表格有更清楚的空隙。"></a></div><figcaption>汇报风格第 4 页。标题更大，查表提示和表格有更清楚的空隙。</figcaption></figure></div>
+<p>正文和标题的排法来自同一份候选稿。表格仍是 PPTX 里的表格，可在演示软件中修改列宽与表头。脚本重新打开生成文件，对表格单元格、内嵌图像和讲者备注逐页比对。</p></article>
+<footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 7 / 12</b></footer>
+</section>
+<section class="sheet" id="p97973-8">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>论文转学术 PPT</span></header>
+<article class="content"><h1>主题怎么换，页面内容怎么核对</h1>
+<p>第 5 页单独留出图表区，图片在区内保持原比例居中，来源行在其下方。页脚会按页面标题匹配证据表。扉页没有可映射的研究主张，实际有出处行的页面从第 2 页到第 7 页。查看回执时可以把这 6 页和正文页一一对上。</p>
+<table>
+<thead>
+<tr>
+<th>处理</th>
+<th>期刊风格</th>
+<th>汇报风格</th>
+<th>比对项目</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>标题</td>
+<td>27 磅</td>
+<td>31 磅</td>
+<td>页标题文字</td>
+</tr>
+<tr>
+<td>较短正文</td>
+<td>19 磅</td>
+<td>22 磅</td>
+<td>每页原有正文</td>
+</tr>
+<tr>
+<td>图表</td>
+<td>源比例放入图片区</td>
+<td>源比例放入图片区</td>
+<td>嵌图校验值和裁切</td>
+</tr>
+<tr>
+<td>图源行</td>
+<td>同页页脚标注</td>
+<td>同页页脚标注</td>
+<td>第 2–7 页</td>
+</tr>
+<tr>
+<td>讲者备注</td>
+<td>在备注区保留</td>
+<td>在备注区保留</td>
+<td>逐页备注文本</td>
+</tr>
+</tbody>
+</table>
+<p>标题和正文的字号来自两个主题预设。较长段落或带图表的页面还有自己的字号选择。版本比对针对已修订候选，新增的出处行也单独列进回执。</p>
+<p class="sources"><a href="97973-paper-to-ppt/visual/make_styles.py">样式生成脚本</a> · <a href="97973-paper-to-ppt/visual/output/build-receipt.json">两版构建回执</a></p></article>
+<footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 8 / 12</b></footer>
+</section>
+<section class="sheet" id="p97973-9">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>论文转学术 PPT</span></header>
+<article class="content"><h1>人工检查放映画面的反馈</h1>
+<p>我要求打开实际生成的演示文件，逐页看图例、坐标刻度、表格和页底。检查第 5 页时，页内已出现主张，却找不到支持它的图，因此回到文件的图片对象定位了零高度。恢复图框后继续检查画面边缘，坐标刻度的疑点对应到旧模板留下的裁切。</p>
+<table>
+<thead>
+<tr>
+<th>人工提出的要求</th>
+<th>采取的修改</th>
+<th>在哪儿检查</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>听众能随时问来源</td>
+<td>把图、表编号和出处放回在讲的页面</td>
+<td>第 2–7 页及证据映射</td>
+</tr>
+<tr>
+<td>页内数字看得见</td>
+<td>恢复图片高度，清除模板裁切</td>
+<td>第 5 页归档和新放映截图</td>
+</tr>
+<tr>
+<td>汇报时间缩短</td>
+<td>讲稿在备注区单独收敛</td>
+<td>演示稿的讲者备注</td>
+</tr>
+</tbody>
+</table>
+<p>流程设计也是一次人工取舍。页序先按现场需要组织，程序负责让版式、备注、证据和可编辑对象进入文件。人要决定该页应回答的那个问题，并确认图里的变化确实支持这句话。</p></article>
+<footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 9 / 12</b></footer>
+</section>
+<section class="sheet" id="p97973-10">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>论文转学术 PPT</span></header>
+<article class="content"><h1>用演示软件打开后的核查</h1>
+<p>PPTX 容器检查能确认媒体和文字对象存在，第 5 页的零高度仍要查实际放映。我们因此保留了两层记录。一层重开生成的 PPTX，逐页比对文字、表格、媒体哈希和备注，并量图框尺寸。另一层调用本机 WPS 演示分别打开和导出，使每一张截图来自实际放映文件。</p>
+<table>
+<thead>
+<tr>
+<th>复核对象</th>
+<th>本次记录</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>旧版对照</td>
+<td>用同输入的归档文件导出第 5 页</td>
+</tr>
+<tr>
+<td>期刊风格</td>
+<td>从可编辑 PPTX 实际导出 8 页</td>
+</tr>
+<tr>
+<td>汇报放映版</td>
+<td>从可编辑 PPTX 实际导出 8 页</td>
+</tr>
+<tr>
+<td>放映图尺寸</td>
+<td>每张 1600 × 900 像素</td>
+</tr>
+<tr>
+<td>输出核验</td>
+<td>回执留有输入文件和截图的校验值</td>
+</tr>
+</tbody>
+</table>
+<p>软件回执里 COM 接口名称显示 Microsoft PowerPoint，本机实现路径指向 WPS Office 12.1.0.28488。复现者可以在回执里同时核对接口名称和程序路径。</p>
+<p class="sources"><a href="97973-paper-to-ppt/visual/output/office-receipt.json">本机演示软件导出记录</a> · <a href="97973-paper-to-ppt/visual/export_office.ps1">导出脚本</a></p></article>
+<footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 10 / 12</b></footer>
+</section>
+<section class="sheet" id="p97973-11">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>论文转学术 PPT</span></header>
+<article class="content"><h1>参评结果与现场可见变化</h1>
+<p>平台原参评编号为 <strong>97973</strong>，回执为 <strong>79.67 分</strong>。这次补充复测针对同一份八页教学稿，前后对照第 5 页，并实际打开两个风格的完整 PPTX。验收结果可以写到页号和对象上。</p>
+<table>
+<thead>
+<tr>
+<th>验收点</th>
+<th>实测结果</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>有可见证据行的正文页</td>
+<td>两版均为第 2–7 页</td>
+</tr>
+<tr>
+<td>第 5 页图片框</td>
+<td>两版均约 7.086 × 4.65 英寸</td>
+</tr>
+<tr>
+<td>第 5 页裁切</td>
+<td>两版四边均为 0</td>
+</tr>
+<tr>
+<td>页面内容</td>
+<td>两版的原有文字、表值、内嵌图片和备注与候选一致</td>
+</tr>
+<tr>
+<td>实际放映导出</td>
+<td>两版共 16 页，另有归档第 5 页可对照</td>
+</tr>
+</tbody>
+</table>
+<p>成品页和回执使用相同的页号。评委从放映截图确认刻度与来源出现的位置，再打开可编辑文件检查图框或表格即可。原参评成绩来自平台回执，版式结果来自本机生成和放映记录。</p>
+<p class="sources"><a href="https://play.bohrium.com/api/attempts/97973">平台评测回执</a> · <a href="97973-paper-to-ppt/visual/output/build-receipt.json">文件与画面记录</a></p></article>
+<footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 11 / 12</b></footer>
+</section>
+<section class="sheet" id="p97973-12">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>论文转学术 PPT</span></header>
+<article class="content"><h1>作品包与复现入口</h1>
+<p>下载开发包后可以直接打开两套 PPTX。建议从第 4 页的主表进入，第 5 页对照柱形图，然后回到第 3 页教学材料查数据。原参评文件校验表列了 30 个已发布技能文件，对照包中也附有原演示的相应留档。</p>
+<table>
+<thead>
+<tr>
+<th>目录</th>
+<th>可检查的材料</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>original/skill/</td>
+<td>原技能、模板映射和交付检查</td>
+</tr>
+<tr>
+<td>evidence/</td>
+<td>同一教学输入的原 PPTX</td>
+</tr>
+<tr>
+<td>visual/input/</td>
+<td>已修候选、页规格、证据映射和教学论文</td>
+</tr>
+<tr>
+<td>visual/output/</td>
+<td>双风格 PPTX、放映图、构建和导出回执</td>
+</tr>
+</tbody>
+</table>
+<p>在 visual/ 按说明安装 requirements.txt，再运行 python make_styles.py，可以重建两个可编辑文件。需要与实际放映画面比对时，使用 Windows 的演示软件导出脚本。图框尺寸、裁切与回执都可重新查看。</p>
+<p class="sources"><a href="97973-paper-to-ppt/visual/output/academic-deck-journal.pptx">期刊风格成品</a> · <a href="97973-paper-to-ppt/visual/output/academic-deck-screen.pptx">汇报风格成品</a> · <a href="97973-paper-to-ppt/visual/README.md">复现步骤</a></p></article>
+<footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 12 / 12</b></footer>
+</section>
+<section class="sheet opening" id="p97977-1">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>科研示意图生成与编辑</span></header>
+<article class="content"><h1>让科研示意图把关系说清楚</h1>
+<p>科研示意图常用方框和箭头。读者看到两个框连起来，还需要知道谁和谁发生了什么。教学例开头，TNF-α 与受体 TNFR1 结合，随后 TNFR1 招募了衔接蛋白 TRADD。两根箭头挨得很近，线旁写明“结合”和“招募”，才能顺着图读出两个动作。</p>
+<p>我把关系清单定为绘图和编辑时共用的材料。每条线有编号，编号对应起点、终点、动作和原句。改排版时，程序从同一份清单重新画。读者可以对照两套画法直接检查箭头有没有改义，也能沿着编号找到原文。</p>
+<figure><div class="frame"><a href="97977-schematic/visual/output/schematic-screen.png"><img src="97977-schematic/visual/output/schematic-screen.png" alt="教学例的汇报风格成品。六个框排成横向阅读顺序，五个动作都在线旁。"></a></div><figcaption>教学例的汇报风格成品。六个框排成横向阅读顺序，五个动作都在线旁。</figcaption></figure>
+<p class="reading"><strong>阅读顺序</strong>　2–5 页讲关系含义与绘图程序。6–8 页核对两套画法和编辑约定。9–12 页记录人工反馈、浏览器结果、原评测和复现资料。</p></article>
+<footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 1 / 12</b></footer>
+</section>
+<section class="sheet" id="p97977-2">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>科研示意图生成与编辑</span></header>
+<article class="content"><h1>箭头旁的动词</h1>
+<p>在教学例中，结合后的受体把 TRADD 带到这个位置，这就是这里“招募”的意思。读者需要从 TNFR1 沿线指到 TRADD。下一条“招募”线从 TRADD 开始，去往 RIPK1。图上连着两个“招募”，关系清单用起点和终点分清它们。</p>
+<table>
+<thead>
+<tr>
+<th>线号</th>
+<th>图上的起止</th>
+<th>写在线旁的动作</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>R1</td>
+<td>TNF-α → TNFR1</td>
+<td>结合</td>
+</tr>
+<tr>
+<td>R2</td>
+<td>TNFR1 → TRADD</td>
+<td>招募</td>
+</tr>
+<tr>
+<td>R3</td>
+<td>TRADD → RIPK1</td>
+<td>招募</td>
+</tr>
+<tr>
+<td>R4</td>
+<td>RIPK1 → NF-κB</td>
+<td>激活</td>
+</tr>
+<tr>
+<td>R5</td>
+<td>NF-κB → IL6</td>
+<td>上调转录</td>
+</tr>
+</tbody>
+</table>
+<p>配色为读图提供第二个线索。补充图把前面的结合和招募用深蓝标出，靠后的激活和上调转录用偏红的色调。两条同名的“招募”仍要靠箭头两端区分。遇到竖排、横排或灰度打印，读者也可以顺着文字与箭头读出动作。</p>
+<p class="sources"><a href="97977-schematic/original/skill/examples/sources/figure03-note.md">教学材料原句</a> · <a href="97977-schematic/visual/input/schematic.json">五条关系的清单</a></p></article>
+<footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 2 / 12</b></footer>
+</section>
+<section class="sheet" id="p97977-3">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>科研示意图生成与编辑</span></header>
+<article class="content"><h1>从原句到一条可查的线</h1>
+<p>资料写着“TNFR1 招募衔接蛋白 TRADD”。清单把受体和衔接蛋白各编一个号，对应 E2、E3。绘图程序读的是 R2 的起点 E2、终点 E3 和关系类别 recruits。清单同时保留原句与位置，所以编辑时可以用新标签回查含义。</p>
+<table>
+<thead>
+<tr>
+<th>R2 的字段</th>
+<th>清单中保存的信息</th>
+<th>图面用途</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>from、to</td>
+<td>E2、E3</td>
+<td>确定箭尾和箭头</td>
+</tr>
+<tr>
+<td>kind</td>
+<td>recruits</td>
+<td>给程序选择线形和显示词的依据</td>
+</tr>
+<tr>
+<td>source</td>
+<td>figure03-note.md 第 3.1 节第 2 行</td>
+<td>回到原文位置</td>
+</tr>
+<tr>
+<td>evidence</td>
+<td>“TNFR1 招募衔接蛋白 TRADD”</td>
+<td>审阅原来表达的动作</td>
+</tr>
+</tbody>
+</table>
+<p>原材料同一行还写了 TRADD 再招募 RIPK1。清单把这半句交给 R3，R2 和 R3 共享一个来源位置，拥有各自的证据文字和端点。这种写法方便核对“原文一句里的两件事”有没有都进入图里。</p></article>
+<footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 3 / 12</b></footer>
+</section>
+<section class="sheet" id="p97977-4">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>科研示意图生成与编辑</span></header>
+<article class="content"><h1>原参评技能的绘制与校验</h1>
+<p>原技能可以从论文摘录、图注或说明读出对象和关系草稿。确认编号和出处之后，计划检查会查关系两端能否在对象清单里找到、关系类别是否有对应的表示，再把材料交给绘图。生成后保存分层 SVG、可见预览和交付记录。图中的正文是 SVG 文本，可以随源文件继续编辑。</p>
+<table>
+<thead>
+<tr>
+<th>环节</th>
+<th>参与文件</th>
+<th>留下的记录</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>读原材料和草拟</td>
+<td>SKILL.md、PDF 读取工具、原始材料</td>
+<td>可回查的文字和对象</td>
+</tr>
+<tr>
+<td>编号与关系检查</td>
+<td>ER_MANIFEST.md、relation-dict.json</td>
+<td>带类别和出处的关系清单</td>
+</tr>
+<tr>
+<td>画图与导出</td>
+<td>main.py 及绘图脚本</td>
+<td>分层 SVG、PNG、PDF</td>
+</tr>
+<tr>
+<td>出图后回查</td>
+<td>交付约定、检查表及结果记录</td>
+<td>编辑记录、检查结果、result.json</td>
+</tr>
+</tbody>
+</table>
+<p>做样式补充时，沿用保存下来的已验证清单，使用 Graphviz 生成两套 SVG，再用 Chrome 留下实际打开后的结果。原技能的读取、绘制和编辑约定可以在原始文件目录对照。</p>
+<p class="sources"><a href="97977-schematic/original/skill/SKILL.md">原参评版 SKILL.md</a> · <a href="97977-schematic/original/skill/references/ER_MANIFEST.md">关系清单约定</a></p></article>
+<footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 4 / 12</b></footer>
+</section>
+<section class="sheet" id="p97977-5">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>科研示意图生成与编辑</span></header>
+<article class="content"><h1>归档图与补充版的视觉对照</h1>
+<p>归档图给不同关系安排了样式，也保留了图例等信息。准备展示时，我要求把注意力拉回箭头，关系的动作要在相邻的两个对象之间读出来。补充版把关系文字放到线旁，让读者先读当前这条线，再看下一条。横排的图拿来放映时，阅读可以从左到右一口气走到 IL6。</p>
+<div class="stack"><figure><div class="frame"><a href="97977-schematic/evidence/archived-schematic.png"><img src="97977-schematic/evidence/archived-schematic.png" alt="原参评技能的教学示例留档图。"></a></div><figcaption>原参评技能的教学示例留档图。</figcaption></figure><figure><div class="frame"><a href="97977-schematic/visual/output/schematic-screen.png"><img src="97977-schematic/visual/output/schematic-screen.png" alt="补充汇报版。线旁写动作，关系从左至右排列。点开图片可看原尺寸。"></a></div><figcaption>补充汇报版。线旁写动作，关系从左至右排列。点开图片可看原尺寸。</figcaption></figure></div>
+<p>调整版面会把同一个编号放到新的位置。比如 R4 在横排上连接相邻两框，印刷版上则改成顺着纵向往下读。R4 的起点、终点和证据仍是同一条。浏览器可以查连接，人工可以看箭头上的“激活”还在不在。</p></article>
+<footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 5 / 12</b></footer>
+</section>
+<section class="sheet" id="p97977-6">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>科研示意图生成与编辑</span></header>
+<article class="content"><h1>窄栏与投影的排版</h1>
+<p>期刊版沿竖直方向布图，适合在较窄的位置放一条较长的关系链。汇报版把六个对象横着铺开，适合宽屏，读者可以从 TNF-α 一直读到 IL6。两个结果都写出动作词，颜色提供类别线索，线的方向给出阅读顺序。</p>
+<div class="pair"><figure><div class="frame"><a href="97977-schematic/visual/output/schematic-journal.png"><img src="97977-schematic/visual/output/schematic-journal.png" alt="期刊风格采用纵排。沿箭头往下可以逐个读到结合、招募、激活和上调转录。"></a></div><figcaption>期刊风格采用纵排。沿箭头往下可以逐个读到结合、招募、激活和上调转录。</figcaption></figure><figure><div class="frame"><a href="97977-schematic/visual/output/schematic-screen.png"><img src="97977-schematic/visual/output/schematic-screen.png" alt="汇报风格采用横排。字号与间距的预设略大，线旁仍保留同样的动作词。"></a></div><figcaption>汇报风格采用横排。字号与间距的预设略大，线旁仍保留同样的动作词。</figcaption></figure></div>
+<p>浏览器导出的两张整图分别为 435 × 974 和 1638 × 235 像素。尺寸来自各自内容排布和导出范围，体现了同一份清单可以占用不同形状的版面。作品包里保留两张原尺寸 PNG 和两份可编辑 SVG。</p></article>
+<footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 6 / 12</b></footer>
+</section>
+<section class="sheet" id="p97977-7">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>科研示意图生成与编辑</span></header>
+<article class="content"><h1>换画法时保留哪些信息</h1>
+<p>两套 SVG 出自同一份输入，运行记录给出同一个输入 SHA-256。程序把每条边的编号、起点、终点、类别和出处留在记录里。比较 R1 到 R5 时，用编号把两套图中的连线一一配对，再查两端是否一致。换成纵排后，画面里的方向会转弯，编号对应的“谁指向谁”仍能逐一核对。</p>
+<table>
+<thead>
+<tr>
+<th>比较对象</th>
+<th>两版共同内容</th>
+<th>各版调整的内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>六个图框</td>
+<td>编号与材料里的对象</td>
+<td>图框位置、间距</td>
+</tr>
+<tr>
+<td>五条线</td>
+<td>编号、起点、终点、类别</td>
+<td>在画布上往上、往下或往右走</td>
+</tr>
+<tr>
+<td>标签</td>
+<td>结合、招募、激活、上调转录</td>
+<td>文字边距和位置</td>
+</tr>
+<tr>
+<td>来源</td>
+<td>逐项保留原材料位置</td>
+<td>版面可集中或分散呈现</td>
+</tr>
+</tbody>
+</table>
+<p>浏览器另外量了文字是否落在所属的框内、线旁的标签是否压住框、有无可见内容跑到画布外。核对编号能发现关系改动，量显示边界能定位阅读困难的原因。</p>
+<p class="sources"><a href="97977-schematic/visual/output/render-receipt.json">关系与来源记录</a> · <a href="97977-schematic/visual/output/browser-receipt.json">浏览器记录</a></p></article>
+<footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 7 / 12</b></footer>
+</section>
+<section class="sheet" id="p97977-8">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>科研示意图生成与编辑</span></header>
+<article class="content"><h1>指定修改范围的办法</h1>
+<p>原参评技能支持按编号对源稿作小范围编辑。举例来说，展示时若想把 R5 的显示词改为“促进 IL6 转录”，先查 R5 的原句，再把范围限定在该关系的显示文字。程序可以继续沿用同一对端点。要是审阅者要改关系本身，就应写明新端点和新出处，编辑记录里可以查到这一项怎样改过。</p>
+<table>
+<thead>
+<tr>
+<th>编辑动作</th>
+<th>先查的字段</th>
+<th>改完后核对的内容</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>改线旁文字</td>
+<td>动作、原句</td>
+<td>箭头两端和关系含义</td>
+</tr>
+<tr>
+<td>移动画框</td>
+<td>对象编号</td>
+<td>相邻线的起止与可读性</td>
+</tr>
+<tr>
+<td>调整字号</td>
+<td>可见文字与尺寸</td>
+<td>文字是否压到框外或连线</td>
+</tr>
+<tr>
+<td>修改科学关系</td>
+<td>两端、类别与新证据</td>
+<td>对应原文以及前后记录</td>
+</tr>
+</tbody>
+</table>
+<p>上述是一种按原包编辑约定提交请求的方式。此次补充实测以换布局为主，留档的两张成品均保留五条关系。实际需要编辑时，可以参考归档中的案例字段和改动记录要求。</p>
+<p class="sources"><a href="97977-schematic/original/skill/examples/case_edit.json">编辑案例输入</a> · <a href="97977-schematic/original/skill/references/OUTPUT_CONTRACT.md">原包输出约定</a></p></article>
+<footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 8 / 12</b></footer>
+</section>
+<section class="sheet" id="p97977-9">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>科研示意图生成与编辑</span></header>
+<article class="content"><h1>人工反馈先处理圆盘图的含义</h1>
+<p>圆盘草稿画出两只轮和一个盘之后，我要求回到论文核对图里画的支点和运动方向。审阅中要把两个位置分清。论文里的固定支点 O 记在实验室坐标里，盘上与轮接触的材料点会随运动更换。把这两处画成同一个随盘运动的点，会让读者以为实验装置的支点也跟着走。</p>
+<table>
+<thead>
+<tr>
+<th>实际反馈</th>
+<th>落进图或清单的改动</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>支点位置需要对照原文</td>
+<td>把 O 标在实验室坐标的固定位置</td>
+</tr>
+<tr>
+<td>盘上的接触点要与 O 分开</td>
+<td>在图注说明接触材料点随运动更换</td>
+</tr>
+<tr>
+<td>审阅箭头的指向</td>
+<td>把质心上升、随后翻倒下落分配给对应的阶段</td>
+</tr>
+<tr>
+<td>导出后一眼应读清主要关系</td>
+<td>打开成品查箭头、标签、画布边缘</td>
+</tr>
+</tbody>
+</table>
+<p>这次分享反馈也改变了本补充例的呈现方式。关系动词要放在相应的线旁，同行读者可以一眼指出争议落在哪一句。用程序写入编号和位置，人就可以把时间用在查原句与决定该画哪几条线上。</p></article>
+<footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 9 / 12</b></footer>
+</section>
+<section class="sheet" id="p97977-10">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>科研示意图生成与编辑</span></header>
+<article class="content"><h1>检查的是画面上哪些地方</h1>
+<p>导出记录先按编号检查每条边的端点。浏览器打开 SVG 后，取实际显示的文字边界，逐项核对与图框的关系。这样可以发现换字体后的变化，例如长词贴到标题框边缘，或者连线标签盖住框。整张图最后再按画布范围检查，输出的 PNG 就用这一个实际显示结果。</p>
+<table>
+<thead>
+<tr>
+<th>复核项目</th>
+<th>期刊版</th>
+<th>汇报版</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>图框编号匹配</td>
+<td>6 个</td>
+<td>6 个</td>
+</tr>
+<tr>
+<td>连线起止匹配</td>
+<td>5 条</td>
+<td>5 条</td>
+</tr>
+<tr>
+<td>文字越出图框</td>
+<td>0 项</td>
+<td>0 项</td>
+</tr>
+<tr>
+<td>连线标签压住图框</td>
+<td>0 项</td>
+<td>0 项</td>
+</tr>
+<tr>
+<td>可见内容越出画布</td>
+<td>0 项</td>
+<td>0 项</td>
+</tr>
+</tbody>
+</table>
+<p>两个结果使用同一个教学输入和实际浏览器渲染。若标签很密，可以先放大 PNG 确认具体哪一段重叠，再回到 SVG 或 DOT 按关系编号改位置。</p>
+<p class="sources"><a href="97977-schematic/visual/browser-check.cjs">浏览器检查程序</a> · <a href="97977-schematic/visual/output/browser-receipt.json">逐项检查回执</a></p></article>
+<footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 10 / 12</b></footer>
+</section>
+<section class="sheet" id="p97977-11">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>科研示意图生成与编辑</span></header>
+<article class="content"><h1>参评结果与补充复测</h1>
+<p>平台原参评编号为 <strong>97977</strong>，成绩回执为 <strong>78.33 分</strong>。补充材料选用包内六个对象、五条关系的教学清单复测两种样式。图片展示版面的不同，渲染记录能逐条核对在换样式时保留了什么。</p>
+<table>
+<thead>
+<tr>
+<th>可以核对的结果</th>
+<th>实测覆盖</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>动作词可见</td>
+<td>两个风格均在连线旁写明五个动作</td>
+</tr>
+<tr>
+<td>关系端点匹配</td>
+<td>R1–R5 全部通过编号核对</td>
+</tr>
+<tr>
+<td>原材料位置</td>
+<td>沿清单逐项回查原材料中的位置</td>
+</tr>
+<tr>
+<td>浏览器显示边界</td>
+<td>两种布局的文字、标签与画布检查均通过</td>
+</tr>
+<tr>
+<td>交付可修改</td>
+<td>两套 DOT、SVG 及可直接查看的 PNG</td>
+</tr>
+</tbody>
+</table>
+<p>从教学例能逐条看到结合、招募、激活和上调转录都进入了图里。读者优先沿箭头读完整条关系，也可以选取一条回查原句。平台回执记录原参评成绩，补充复测回执保存此例两套画法的实际结果。</p>
+<p class="sources"><a href="https://play.bohrium.com/api/attempts/97977">平台评测回执</a> · <a href="97977-schematic/visual/output/render-receipt.json">两套图的渲染记录</a></p></article>
+<footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 11 / 12</b></footer>
+</section>
+<section class="sheet" id="p97977-12">
+<header class="mast">科研绘图与学术 PPT · 第三期补充说明<span>科研示意图生成与编辑</span></header>
+<article class="content"><h1>作品包与复现入口</h1>
+<p>打开教学材料第 3.1 节，可以挑一条关系，例如 R2，跟着编号依次检查清单、SVG 和 PNG。两个视觉成品和旧图都在作品包内。原参评文件校验表列了 34 个已发布技能文件及其校验值。</p>
+<table>
+<thead>
+<tr>
+<th>目录</th>
+<th>可直接打开的资料</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>original/skill/</td>
+<td>原技能、绘图规则、关系字典、教学材料</td>
+</tr>
+<tr>
+<td>evidence/</td>
+<td>原参评教学示例的归档图</td>
+</tr>
+<tr>
+<td>visual/input/</td>
+<td>本轮补充使用的关系清单</td>
+</tr>
+<tr>
+<td>visual/output/</td>
+<td>两个风格的绘图源、可见成品和复测记录</td>
+</tr>
+</tbody>
+</table>
+<p>在 visual/ 运行 npm ci 后，执行 node render.mjs 生成两套图。浏览器检查会打开 SVG，导出 PNG 和边界复核。可以把配色换成印刷版的低饱和度，再从两个成品各找一次 R2 和 R4，确认读图时的动作词及箭头两端与清单相符。</p>
+<p class="sources"><a href="97977-schematic/visual/README.md">开发包的复现说明</a> · <a href="97977-schematic/original/identity.json">原参评文件校验表</a></p></article>
+<footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 12 / 12</b></footer>
+</section>
+</body></html>

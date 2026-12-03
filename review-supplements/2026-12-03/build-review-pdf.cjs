@@ -1,15 +1,19 @@
 const { chromium } = require(process.env.REVIEW_PLAYWRIGHT_MODULE || 'playwright');
 const { pathToFileURL } = require('node:url');
 const path = require('node:path');
+const { execFileSync } = require('node:child_process');
 const root = __dirname;
+const python = process.env.REVIEW_PYTHON || 'python';
+const generator = path.join(root, 'build-review-html.py');
 const publicPath = 'https://github.com/Very12345/pku-efficiency-3/blob/3d74351dc99a3dad334e1f2d9ad178b0a795c28c/review-supplements/2026-12-03/';
 const jobs = [
   ['review-supplement.pdf', ''],
-  ['101181-apparatus-route/supplement-101181.pdf', '1-2'],
-  ['97973-paper-to-ppt/supplement-97973.pdf', '3-4'],
-  ['97977-schematic/supplement-97977.pdf', '5-6'],
+  ['101181-apparatus-route/supplement-101181.pdf', '1-12'],
+  ['97973-paper-to-ppt/supplement-97973.pdf', '13-24'],
+  ['97977-schematic/supplement-97977.pdf', '25-36'],
 ];
 (async () => {
+  execFileSync(python, [generator], {stdio: 'inherit'});
   const browser = await chromium.launch({headless: true, executablePath: process.env.REVIEW_CHROME_EXE});
   try {
     const page = await browser.newPage({viewport:{width:794,height:1122}});
@@ -33,12 +37,13 @@ const jobs = [
         };
       });
     },publicPath);
-    if(layout.length!==6 || layout.some(row=>row.roomBelowContent<7||row.footRoom<25||row.horizontalOverflow)) {
+    if(layout.length!==36 || layout.some(row=>row.roomBelowContent<7||row.footRoom<25||row.horizontalOverflow)) {
       throw Error('Page layout failed: '+JSON.stringify(layout));
     }
     for(const [file,pageRanges] of jobs){
       await page.pdf({path:path.join(root,file),format:'A4',printBackground:true,preferCSSPageSize:true,pageRanges});
     }
+    execFileSync(python, [generator, '--bookmark-pdfs'], {stdio: 'inherit'});
     console.log(JSON.stringify(layout));
   } finally { await browser.close(); }
 })().catch(error => { console.error(error); process.exitCode=1; });
