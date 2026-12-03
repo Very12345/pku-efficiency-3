@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>北大效率赛第三期 · 作品补充说明</title>
+<style>
+  :root {
+    --paper: #f7ecd4;
+    --panel: #fff8e9;
+    --blue: #183956;
+    --muted: #486071;
+    --rose: #9a3c59;
+    --rose-soft: #f1d9dd;
+    --rule: #cdbba4;
+    color: var(--blue);
+    font: 11.15pt/1.72 "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    background: #e5ddd0;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  a { color: var(--blue); text-decoration-thickness: 1px; text-underline-offset: 2px; }
+  .sheet {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    width: 210mm;
+    height: 296.65mm;
+    margin: 24px auto;
+    padding: 15mm 17mm 13mm;
+    background: var(--paper);
+    box-shadow: 0 2px 20px #20190e22;
+  }
+  .sheet::before { content: ""; position: absolute; inset: 0 0 auto; height: 3mm; background: var(--blue); }
+  .sheet::after { content: ""; position: absolute; inset: 0 0 auto auto; width: 38mm; height: 3mm; background: var(--rose); }
+  .mast { display: flex; justify-content: space-between; gap: 8mm; align-items: baseline; padding-top: 1mm; color: var(--muted); font-size: 9pt; }
+  .mast strong { font-weight: 700; color: var(--blue); }
+  .mast span { color: var(--rose); font-weight: 650; }
+  h1, h2, h3, p, figure { margin: 0; }
+  h1 {
+    margin: 7mm 0 3.2mm;
+    font-family: "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+    font-size: 27pt; font-weight: 760; line-height: 1.27; letter-spacing: -.02em;
+  }
+  .follow h1 { font-size: 23pt; margin-top: 7mm; }
+  .deck { color: var(--muted); font-size: 11.4pt; line-height: 1.65; margin-bottom: 4mm; }
+  h2 { margin: 5.2mm 0 1.2mm; font-size: 14.5pt; letter-spacing: -.025em; line-height: 1.3; }
+  h2::before { content: ""; display: inline-block; width: 3.2mm; height: 1.1mm; vertical-align: .24em; margin-right: 2.1mm; background: var(--rose); }
+  h3 { font-size: 10.8pt; margin-bottom: 1mm; line-height: 1.4; }
+  p + p { margin-top: 2.7mm; }
+  .process {
+    display: grid; grid-template-columns: repeat(3,minmax(0,1fr));
+    margin: 4.5mm 0 1mm; border: 1px solid var(--rule);
+    border-left: 1.1mm solid var(--rose); background: var(--panel);
+  }
+  .process div { padding: 2.7mm 3mm; }
+  .process div + div { border-left: 1px solid var(--rule); }
+  .process strong { display: block; font-size: 10pt; }
+  .process small { display: block; margin-top: .5mm; color: var(--muted); font-size: 8.7pt; line-height: 1.5; }
+  figure { margin-top: 4.7mm; }
+  .frame { display: flex; justify-content: center; align-items: center; padding: 2.1mm; background: var(--panel); border: 1px solid var(--rule); }
+  figure img { display: block; object-fit: contain; max-width: 100%; }
+  .wide img { width: 100%; max-height: 97mm; }
+  .diagram img { width: 100%; max-height: 65mm; }
+  figcaption { color: var(--muted); font-size: 9pt; line-height: 1.55; margin-top: 1.45mm; }
+  .side { display: grid; grid-template-columns: minmax(0,1.27fr) minmax(0,1fr); gap: 7mm; align-items: start; }
+  .side figure { margin-top: 5.3mm; }
+  .portrait img { width: 100%; max-height: 101mm; }
+  .narrow img { width: 100%; max-height: 96mm; }
+  .paired { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5mm; margin-top: 3mm; }
+  .paired figure { margin-top: 0; }
+  .paired img { width: 100%; max-height: 48mm; }
+  .band {
+    margin-top: 5mm; padding: 2.8mm 3.6mm; border-left: 1.1mm solid var(--rose);
+    background: var(--rose-soft); line-height: 1.58; font-size: 10.35pt;
+  }
+  .ledger {
+    display: grid; grid-template-columns: repeat(3,minmax(0,1fr));
+    border-block: 1px solid var(--rule); padding: 2.5mm 0; margin-top: 3.4mm; gap: 2.5mm;
+  }
+  .ledger div { min-width: 0; padding-left: 2.5mm; }
+  .ledger div + div { border-left: 1px solid var(--rule); }
+  .ledger strong { display: block; font-size: 14.2pt; font-variant-numeric: tabular-nums; line-height: 1.3; }
+  .ledger span { color: var(--muted); font-size: 8.8pt; line-height: 1.45; display: block; margin-top: .7mm; }
+  .links { margin-top: 3.2mm; font-size: 9pt; color: var(--muted); }
+  .trail { display: grid; grid-template-columns: 19mm 1fr 1.25fr; border-top: 1px solid var(--rule); margin-top: 3.2mm; font-size: 9.6pt; line-height: 1.45; }
+  .trail > div { border-bottom: 1px solid var(--rule); padding: 1.6mm 2mm; }
+  .trail strong { color: var(--rose); }
+  footer { margin-top: auto; display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid var(--rule); padding-top: 2.5mm; font-size: 8.6pt; color: var(--muted); line-height: 1.45; }
+  footer b { color: var(--rose); }
+  @page { size: A4; margin: 0; }
+  @media print {
+    :root { background: var(--paper); }
+    .sheet { margin: 0; box-shadow: none; break-after: page; }
+    .sheet:last-child { break-after: auto; }
+  }
+  @media screen and (max-width: 800px) {
+    .sheet { width: 100%; min-height: 0; height: auto; margin: 0 0 13px; padding: 28px 18px 21px; }
+    h1 { font-size: 25px; }
+    .side { grid-template-columns: 1fr; gap: 0; }
+    .process { grid-template-columns: 1fr; }
+    .process div + div { border-left: 0; border-top: 1px solid var(--rule); }
+    .paired { grid-template-columns: 1fr; }
+    .paired img, .narrow img, .portrait img { max-height: 245px; }
+    footer { margin-top: 20px; }
+  }
+</style>
+</head>
+<body>
+
+<section class="sheet">
+  <header class="mast"><strong>科研绘图和学术 PPT · 第三期补充说明</strong><span>实验装置与技术路线图</span></header>
+  <main class="content">
+    <h1>让装置与步骤都能<br>顺着图读下来</h1>
+    <p class="deck">一张实验图既要画出部件怎么连接，也要让读者知道实验做到哪一步、数据从哪里出来。</p>
+    <h2>同一份清单画出装置和步骤</h2>
+    <p>在冻干机示例里，样品进入主机，主机、冷阱和真空泵通过管路相接。程序从清单读取这些连接，把管路画成砖红虚线，把进样和产物流向画成深蓝箭头。沿虚线查设备，沿箭头追物料，两种连线都留着原编号和出处。</p>
+    <div class="process">
+      <div><strong>材料里找出处</strong><small>摘出装置名称、连接和步骤顺序。</small></div>
+      <div><strong>沿编号放进图</strong><small>绘图前为长标签换行，给连线留位置。</small></div>
+      <div><strong>打开成品核对</strong><small>浏览器检查节点、箭头和画布边缘。</small></div>
+    </div>
+    <figure class="diagram">
+      <div class="frame"><img src="101181-apparatus-route/visual/output/apparatus-screen.png" alt="冻干装置汇报图，虚线表示管路，箭头表示流向"></div>
+      <figcaption>冻干机装置教学示例 · 汇报版。样品、装置和产物的连接可在包内的清单中逐条核对。</figcaption>
+    </figure>
+    <p class="links"><a href="101181-apparatus-route/original/skill/SKILL.md">原技能与连接规则</a>　·　<a href="101181-apparatus-route/visual/input/apparatus.json">装置输入清单</a></p>
+  </main>
+  <footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 1 / 2</b></footer>
+</section>
+
+<section class="sheet follow">
+  <header class="mast"><strong>第三期补充说明</strong><span>实验装置与技术路线图</span></header>
+  <main class="content">
+    <h1>沿着路线找回实验出处</h1>
+    <div class="side">
+      <div>
+        <h2>复核先从读图的人出发</h2>
+        <p>圆盘装置草稿把盘半径和支点到质心的距离用了同一个字母。复核时，我们回到论文，把固定的盘半径与会随运动变化的那段距离分别标清，也去掉了原文没有交代的色标半径。</p>
+        <p>原路线示例还有一个排版问题。长步骤名挤出了框，图例贴得太靠下。补充渲染先给文字留空间，再排箭头；期刊版收紧画幅，汇报版用阶段框指示步骤所在位置。</p>
+        <h2>人给出的修改依据</h2>
+        <p>分享前我要求把装置和测量过程拆开讲，并在实际图上复查标注和箭头。圆盘稿的尺寸反馈进入了复核清单。换到文库筛选示例，程序重新渲染后逐条核对连线的方向。</p>
+      </div>
+      <figure class="portrait">
+        <div class="frame"><img src="101181-apparatus-route/visual/output/route-screen.png" alt="文库筛选路线汇报版，包含三个研究阶段"></div>
+        <figcaption>路线教学示例 · 汇报版。完整尺寸随作品包提供。</figcaption>
+      </figure>
+    </div>
+    <div class="ledger">
+      <div><strong>10 / 9</strong><span>路线图保留的图元与连线</span></div>
+      <div><strong>6 / 5</strong><span>装置图保留的图元与连线</span></div>
+      <div><strong>4 张</strong><span>两套风格的浏览器复测图</span></div>
+    </div>
+    <p class="links">原参评成绩 74.33 分。<a href="https://play.bohrium.com/api/attempts/101181">正式评分回执</a>　·　<a href="101181-apparatus-route/visual/output/browser-receipt.json">起止点和画布检查</a></p>
+  </main>
+  <footer><span>让装置与步骤都能顺着图读下来</span><b>参评 #101181 · 2 / 2</b></footer>
+</section>
+
+<section class="sheet">
+  <header class="mast"><strong>科研绘图和学术 PPT · 第三期补充说明</strong><span>论文转学术 PPT</span></header>
+  <main class="content">
+    <h1>让每页汇报都能回到论文</h1>
+    <p class="deck">读到一条主张时，讲者和听众能在该页找到它来自哪张图、哪张表或哪一节。</p>
+    <h2>把主张和出处一起排到页上</h2>
+    <p>听众问“这根柱子从哪个表里来的”时，讲者通常正停在图表页。原技能先从论文提炼页级主张，再把图表、页码和讲者备注放进页面规格。第 5 页的柱形图来自示例表，页下注明第 3 页的表和图，同一份出处表也能独立查看。</p>
+    <div class="process">
+      <div><strong>从论文锁定证据</strong><small>给图号、表号和引文记下页码。</small></div>
+      <div><strong>按页编排可编辑稿</strong><small>逐页匹配主张、素材与讲者备注。</small></div>
+      <div><strong>在放映时检查</strong><small>验图片框、刻度、页脚和文字边界。</small></div>
+    </div>
+    <figure class="wide">
+      <div class="frame"><img src="97973-paper-to-ppt/visual/output/screen/slide-05.png" alt="汇报式第五页，柱形图和论文出处可见"></div>
+      <figcaption>补充版第 5 页 · 汇报风格。标题、刻度和页尾出处均来自实际放映导出。</figcaption>
+    </figure>
+    <p class="links"><a href="97973-paper-to-ppt/visual/input/evidence_map.json">逐页出处表</a>　·　<a href="97973-paper-to-ppt/visual/input/materials/paper-mini.txt">包内教学材料</a></p>
+  </main>
+  <footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 1 / 2</b></footer>
+</section>
+
+<section class="sheet follow">
+  <header class="mast"><strong>第三期补充说明</strong><span>论文转学术 PPT</span></header>
+  <main class="content">
+    <h1>模板裁切为什么要在放映时查</h1>
+    <h2>修图框时保住刻度与标注</h2>
+    <p>第 5 页的图像原本已经嵌在 PPTX 中，那一页的图片框高度却是零。恢复图框后，模板还会沿两侧裁掉图像。补充版按自然比例重新放置图表，关闭四边裁切，并把出处放在图片区下方。期刊版收紧文字间距，汇报版放大标题和正文，两版沿用同一张图和同一套出处。</p>
+    <h2>人决定什么能出现在汇报页上</h2>
+    <p>我要求用真演示文件复查刻度、图例和页底，再按分享时长收敛讲稿。修改时只调整页面布局和显示，把原来能编辑的文字、表格、图片和备注留给后续讲解。把来源放在页面上，现场核对就不用跳到讲稿或最后一页。</p>
+    <div class="paired">
+      <figure>
+        <div class="frame"><img src="97973-paper-to-ppt/visual/output/journal/slide-04.png" alt="期刊风格的结果表页"></div>
+        <figcaption>期刊版 · 结果表页</figcaption>
+      </figure>
+      <figure>
+        <div class="frame"><img src="97973-paper-to-ppt/visual/output/screen/slide-04.png" alt="汇报风格的结果表页"></div>
+        <figcaption>汇报版 · 结果表页</figcaption>
+      </figure>
+    </div>
+    <div class="ledger">
+      <div><strong>16 页</strong><span>WPS 演示实际导出的两套成品</span></div>
+      <div><strong>6 页</strong><span>每套有可见出处的正文页</span></div>
+      <div><strong>0 裁切</strong><span>第 5 页图表的四边裁切值</span></div>
+    </div>
+    <p class="links">原参评成绩 79.67 分。<a href="https://play.bohrium.com/api/attempts/97973">正式评分回执</a>　·　<a href="97973-paper-to-ppt/visual/output/office-receipt.json">实际放映导出记录</a></p>
+  </main>
+  <footer><span>让每页汇报都能回到论文</span><b>参评 #97973 · 2 / 2</b></footer>
+</section>
+
+<section class="sheet">
+  <header class="mast"><strong>科研绘图和学术 PPT · 第三期补充说明</strong><span>科研示意图生成与编辑</span></header>
+  <main class="content">
+    <h1>让科研示意图把关系说清楚</h1>
+    <p class="deck">改完一个标签，仍能沿着编号核对箭头连了谁、表达什么、根据哪句话。</p>
+    <h2>先把每条线说清楚</h2>
+    <p>教学示例里，TNF-α 结合受体 TNFR1，TNFR1 随后招募 TRADD。读者顺着两根箭头走时，要在第一根箭头旁看到“结合”，在第二根看到“招募”。原技能先给每条关系记录起点、终点、动作和出处，再根据这份清单布置图形。</p>
+    <div class="process">
+      <div><strong>整理原文</strong><small>记下对象、关系和出处。</small></div>
+      <div><strong>换成可编辑图稿</strong><small>关系编号随箭头保留。</small></div>
+      <div><strong>核对实际可见的字</strong><small>同时查画布、箭头端点与标签。</small></div>
+    </div>
+    <figure class="diagram">
+      <div class="frame"><img src="97977-schematic/visual/output/schematic-screen.png" alt="汇报式示意图，标出结合、招募、激活和上调转录"></div>
+      <figcaption>汇报版横图 · 蓝色标记结合和招募，红色标记激活与上调转录。</figcaption>
+    </figure>
+    <div class="trail" aria-label="图中关系举例">
+      <div><strong>R1</strong></div><div>结合</div><div>TNF-α → TNFR1</div>
+      <div><strong>R2</strong></div><div>招募</div><div>TNFR1 → TRADD</div>
+      <div><strong>R4</strong></div><div>激活</div><div>RIPK1 → NF-κB</div>
+      <div><strong>R5</strong></div><div>上调转录</div><div>NF-κB → IL6</div>
+    </div>
+    <p class="links"><a href="97977-schematic/original/skill/examples/sources/figure03-note.md">示例原文</a>　·　<a href="97977-schematic/visual/input/schematic.json">关系编号、出处与文字清单</a></p>
+  </main>
+  <footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 1 / 2</b></footer>
+</section>
+
+<section class="sheet follow">
+  <header class="mast"><strong>第三期补充说明</strong><span>科研示意图生成与编辑</span></header>
+  <main class="content">
+    <h1>换了布局，怎么核对关系</h1>
+    <div class="side">
+      <div>
+        <h2>先改含义，再改画面</h2>
+        <p>分享用的圆盘稿把两个位置写得容易混淆。实验室坐标的支点固定在 O，圆盘上实际碰到轮子的材料点会更换。我要求回到论文查这两个位置，再看草稿箭头指向哪里。复核也把上升、翻倒和下落画成同一周期里的几个阶段。</p>
+        <h2>用同一份清单换版式</h2>
+        <p>这次用另一个包内示例核验换版式。期刊版纵排，汇报版横排。两套图都把关系名写在线边，箭头两端和原出处按编号保存。浏览器打开矢量图后，再逐条对照实际画出的起点、终点和标签边界。</p>
+        <div class="band">复核时可先改一根线的动作词，再沿该线核对两侧对象。换版式后继续凭编号回查。</div>
+      </div>
+      <figure class="narrow">
+        <div class="frame"><img src="97977-schematic/visual/output/schematic-journal.png" alt="期刊版纵排图，保留六个图元和五条关系"></div>
+        <figcaption>期刊版纵图。图内关系与横图按编号对应。</figcaption>
+      </figure>
+    </div>
+    <div class="ledger">
+      <div><strong>6 个</strong><span>两套图保留的对象</span></div>
+      <div><strong>5 条</strong><span>两套图保留的关系</span></div>
+      <div><strong>2 种</strong><span>完成实际浏览器检查的排法</span></div>
+    </div>
+    <p class="links">原参评成绩 78.33 分。<a href="https://play.bohrium.com/api/attempts/97977">正式评分回执</a>　·　<a href="97977-schematic/visual/output/browser-receipt.json">箭头起止与文字边界检查</a></p>
+  </main>
+  <footer><span>让科研示意图把关系说清楚</span><b>参评 #97977 · 2 / 2</b></footer>
+</section>
+
+</body>
+</html>
